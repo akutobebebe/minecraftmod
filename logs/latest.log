@@ -1,0 +1,1299 @@
+[17:35:43] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLServerTweaker
+[17:35:43] [main/INFO] [LaunchWrapper]: Using primary tweak class name net.minecraftforge.fml.common.launcher.FMLServerTweaker
+[17:35:43] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLServerTweaker
+[17:35:43] [main/DEBUG] [FML]: Injecting tracing printstreams for STDOUT/STDERR.
+[17:35:43] [main/INFO] [FML]: Forge Mod Loader version 14.23.5.2860 for Minecraft 1.12.2 loading
+[17:35:43] [main/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_252, running on Mac OS X:x86_64:26.5, installed at /Users/admin/Desktop/Minecraft_serv/CustomJAVA
+[17:35:43] [main/DEBUG] [FML]: Java classpath at launch is:
+[17:35:43] [main/DEBUG] [FML]:     mohist-1.12.2-2d59d5a4-server.jar
+[17:35:43] [main/DEBUG] [FML]: Java library path at launch is:
+[17:35:43] [main/DEBUG] [FML]:     /Users/admin/Library/Java/Extensions
+[17:35:43] [main/DEBUG] [FML]:     /Library/Java/Extensions
+[17:35:43] [main/DEBUG] [FML]:     /Network/Library/Java/Extensions
+[17:35:43] [main/DEBUG] [FML]:     /System/Library/Java/Extensions
+[17:35:43] [main/DEBUG] [FML]:     /usr/lib/java
+[17:35:43] [main/DEBUG] [FML]:     .
+[17:35:43] [main/DEBUG] [FML]: Determined Minecraft Libraries Root: ./libraries
+[17:35:43] [main/DEBUG] [FML]: Cleaning up mods folder: ./mods
+[17:35:43] [main/DEBUG] [FML]: Examining file: extrautils2-1.12.2-1.9.9.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: moartinkers-0.6.0.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: IndustrialUpgrade-1.12.2-3.3.0.47.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: morebees-1.12.2-2.0.1.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: industrialforegoing-1.12.2-1.11.5-215.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: brandonscore-1.12.2-2.4.20.162-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: gendustry-1.6.5.8-mc1.12.2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: journeymap-1.12.2-5.7.1p2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: 1.12.2-.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: tesla-core-lib-1.12.2-1.0.15.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: jei_1.12.2-4.16.1.1012.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: cofhcore-1.12.2-4.6.6.1-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: taiga-1.12.2-1.3.4.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: clumps-3.1.2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: StorageDrawers-1.12.2-5.4.2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: ThermalExpansion-1.12.2-5.5.7.1-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: ironchest_1.12.2_7.0.72.847.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: tconstruct-1.12.2-2.13.0.183.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: mantle-1.12-1.3.3.55.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: draconic-additions-1.12.2-1.17.0.45-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: justenoughenergistics-1.12.2-1.0.8.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: placebo-1.12.2-1.6.1.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: fastfurnace-1.12.2-1.3.1.jar
+[17:35:43] [main/ERROR] [FML]: Unable to read the jar file avaritia-1.12.2-3.3.0.37-universal.jar - ignoring
+java.util.zip.ZipException: error in opening zip file
+	at java.util.zip.ZipFile.open(Native Method) ~[?:1.8.0_252]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:225) ~[?:1.8.0_252]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:155) ~[?:1.8.0_252]
+	at java.util.jar.JarFile.<init>(JarFile.java:166) ~[?:1.8.0_252]
+	at java.util.jar.JarFile.<init>(JarFile.java:130) ~[?:1.8.0_252]
+	at net.minecraftforge.fml.relauncher.libraries.LibraryManager.extractPacked(LibraryManager.java:165) [mohist-1.12.2-2d59d5a4-server.jar:?]
+	at net.minecraftforge.fml.relauncher.libraries.LibraryManager.cleanDirectory(LibraryManager.java:134) [mohist-1.12.2-2d59d5a4-server.jar:?]
+	at net.minecraftforge.fml.relauncher.libraries.LibraryManager.setup(LibraryManager.java:93) [mohist-1.12.2-2d59d5a4-server.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupHome(FMLLaunchHandler.java:108) [mohist-1.12.2-2d59d5a4-server.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupServer(FMLLaunchHandler.java:92) [mohist-1.12.2-2d59d5a4-server.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.configureForServerLaunch(FMLLaunchHandler.java:62) [mohist-1.12.2-2d59d5a4-server.jar:?]
+	at net.minecraftforge.fml.common.launcher.FMLServerTweaker.injectIntoClassLoader(FMLServerTweaker.java:60) [mohist-1.12.2-2d59d5a4-server.jar:?]
+	at net.minecraft.launchwrapper.Launch.launch(Launch.java:115) [launchwrapper-1.12.jar:?]
+	at net.minecraft.launchwrapper.Launch.main(Launch.java:28) [launchwrapper-1.12.jar:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_252]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_252]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_252]
+	at java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_252]
+	at net.minecraftforge.fml.relauncher.ServerLaunchWrapper.run(ServerLaunchWrapper.java:70) [mohist-1.12.2-2d59d5a4-server.jar:?]
+	at net.minecraftforge.fml.relauncher.ServerLaunchWrapper.main(ServerLaunchWrapper.java:36) [mohist-1.12.2-2d59d5a4-server.jar:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_252]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_252]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_252]
+	at java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_252]
+	at com.mohistmc.MohistMC.main(MohistMC.java:78) [mohist-1.12.2-2d59d5a4-server.jar:1.12.2-2d59d5a]
+[17:35:43] [main/DEBUG] [FML]: Examining file: forestry_1.12.2-5.8.2.422.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: avaritiarecipemaker-1.0.0.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: CoFHWorld-1.12.2-1.4.0.1-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: redstoneflux-1.12-2.1.1.1-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: ae2stuff-0.7.0.4-mc1.12.2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: forgelin-continuous-1.9.24.0.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: packagedauto-mod-1_12_2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: crafttweaker2-1.12-4.1.20.700.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: denseneutroncollectors-1.12.2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: dailyrewards-1.0.1.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: immersiveengineering-0.12-98.jar
+[17:35:43] [main/DEBUG] [FML]: Found existing ContainedDep META-INF/libraries/ImmersiveEngineering-0.12-98-core.jar(blusunrize:ImmersiveEngineering-core:0.12-98) from /Users/admin/Desktop/Minecraft_serv/mods/memory_repo/blusunrize/ImmersiveEngineering-core/0.12-98/ImmersiveEngineering-core-0.12-98.jar extracted to ./mods/immersiveengineering-0.12-98.jar, skipping extraction
+[17:35:43] [main/DEBUG] [FML]: Examining file: ImmersiveEngineering-core-0.12-98.jar
+[17:35:43] [main/DEBUG] [FML]: Making maven link for blusunrize:ImmersiveEngineering:0.12-98 in memory to /Users/admin/Desktop/Minecraft_serv/./mods/immersiveengineering-0.12-98.jar.
+[17:35:43] [main/DEBUG] [FML]: Examining file: bdlib-1.14.4.1-mc1.12.2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: SolarFluxReborn-1.12.2-12.4.11.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: standardexpansion-3.4.173 (1).jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: appliedenergistics2-rv6-stable-7.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: beebetteratbees-0.3.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: packagedavaritia-mod-1_12_2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: betterquesting-3.5.329 (1).jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: foamfix-0.10.10.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: jade-0.1.0.jar
+[17:35:43] [main/DEBUG] [FML]: Making maven link for snownee.jade:Jade:0.1.0 in memory to /Users/admin/Desktop/Minecraft_serv/./mods/jade-0.1.0.jar.
+[17:35:43] [main/DEBUG] [FML]: Examining file: energyconverters_1.12.2_1.3.7.30.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: chameleon-1.12-4.1.3.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: codechickenlib-1.12.2-3.2.3.358-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: careerbees-0.4.0.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: baubles-1.12-1.5.2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: WorldEdit_CUI_FE3_1.12.2_3.0.5.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: projectintelligence-1.12.2-1.0.9.28-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: draconic-evolution-1.12.2-2.3.28.354-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: jeibees-0.9.0.5-mc1.12.2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: hwyla-1.8.26-b41_1.12.2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: tinkersjei-1.2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining file: thermalfoundation-1.12.2-2.6.7.1-universal.jar
+[17:35:43] [main/DEBUG] [FML]: File already proccessed /Users/admin/Desktop/Minecraft_serv/./mods/memory_repo/blusunrize/ImmersiveEngineering-core/0.12-98/ImmersiveEngineering-core-0.12-98.jar, Skipping
+[17:35:43] [main/DEBUG] [FML]: File already proccessed /Users/admin/Desktop/Minecraft_serv/./mods/immersiveengineering-0.12-98.jar, Skipping
+[17:35:43] [main/DEBUG] [FML]: File already proccessed /Users/admin/Desktop/Minecraft_serv/./mods/jade-0.1.0.jar, Skipping
+[17:35:43] [main/DEBUG] [FML]: Enabling runtime deobfuscation
+[17:35:43] [main/DEBUG] [FML]: Instantiating coremod class FMLCorePlugin
+[17:35:43] [main/DEBUG] [FML]: The coremod FMLCorePlugin (net.minecraftforge.fml.relauncher.FMLCorePlugin) is not signed!
+[17:35:43] [main/DEBUG] [FML]: Added access transformer class net.minecraftforge.fml.common.asm.transformers.AccessTransformer to enqueued access transformers
+[17:35:43] [main/DEBUG] [FML]: Enqueued coremod FMLCorePlugin
+[17:35:43] [main/DEBUG] [FML]: Instantiating coremod class FMLForgePlugin
+[17:35:43] [main/DEBUG] [FML]: The coremod FMLForgePlugin (net.minecraftforge.classloading.FMLForgePlugin) is not signed!
+[17:35:43] [main/DEBUG] [FML]: Enqueued coremod FMLForgePlugin
+[17:35:43] [main/DEBUG] [FML]: Instantiating coremod class MohistCorePlugin
+[17:35:43] [main/DEBUG] [FML]: The coremod MohistCorePlugin (com.mohistmc.forge.MohistCorePlugin) is not signed!
+[17:35:43] [main/DEBUG] [FML]: Enqueued coremod MohistCorePlugin
+[17:35:43] [main/DEBUG] [FML]: All fundamental core mods are successfully located
+[17:35:43] [main/DEBUG] [FML]: Discovering coremods
+[17:35:43] [main/INFO] [FML]: Searching /Users/admin/Desktop/Minecraft_serv/./mods for mods
+[17:35:43] [main/DEBUG] [FML]:   Adding extrautils2-1.12.2-1.9.9.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding moartinkers-0.6.0.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding IndustrialUpgrade-1.12.2-3.3.0.47.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding morebees-1.12.2-2.0.1.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding industrialforegoing-1.12.2-1.11.5-215.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding brandonscore-1.12.2-2.4.20.162-universal.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding gendustry-1.6.5.8-mc1.12.2.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding journeymap-1.12.2-5.7.1p2.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding 1.12.2-.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding tesla-core-lib-1.12.2-1.0.15.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding jei_1.12.2-4.16.1.1012.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding cofhcore-1.12.2-4.6.6.1-universal.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding taiga-1.12.2-1.3.4.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding clumps-3.1.2.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding StorageDrawers-1.12.2-5.4.2.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding ThermalExpansion-1.12.2-5.5.7.1-universal.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding ironchest_1.12.2_7.0.72.847.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding tconstruct-1.12.2-2.13.0.183.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding mantle-1.12-1.3.3.55.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding draconic-additions-1.12.2-1.17.0.45-universal.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding justenoughenergistics-1.12.2-1.0.8.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding placebo-1.12.2-1.6.1.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding fastfurnace-1.12.2-1.3.1.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding avaritia-1.12.2-3.3.0.37-universal.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding forestry_1.12.2-5.8.2.422.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding avaritiarecipemaker-1.0.0.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding CoFHWorld-1.12.2-1.4.0.1-universal.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding redstoneflux-1.12-2.1.1.1-universal.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding ae2stuff-0.7.0.4-mc1.12.2.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding forgelin-continuous-1.9.24.0.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding packagedauto-mod-1_12_2.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding crafttweaker2-1.12-4.1.20.700.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding denseneutroncollectors-1.12.2.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding dailyrewards-1.0.1.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding immersiveengineering-0.12-98.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding bdlib-1.14.4.1-mc1.12.2.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding SolarFluxReborn-1.12.2-12.4.11.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding standardexpansion-3.4.173 (1).jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding appliedenergistics2-rv6-stable-7.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding beebetteratbees-0.3.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding packagedavaritia-mod-1_12_2.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding betterquesting-3.5.329 (1).jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding foamfix-0.10.10.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding jade-0.1.0.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding energyconverters_1.12.2_1.3.7.30.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding chameleon-1.12-4.1.3.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding codechickenlib-1.12.2-3.2.3.358-universal.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding careerbees-0.4.0.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding baubles-1.12-1.5.2.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding WorldEdit_CUI_FE3_1.12.2_3.0.5.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding projectintelligence-1.12.2-1.0.9.28-universal.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding draconic-evolution-1.12.2-2.3.28.354-universal.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding jeibees-0.9.0.5-mc1.12.2.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding hwyla-1.8.26-b41_1.12.2.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding tinkersjei-1.2.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]:   Adding thermalfoundation-1.12.2-2.6.7.1-universal.jar to the mod list
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy 1.12.2-.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in 1.12.2-.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy ae2stuff-0.7.0.4-mc1.12.2.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in ae2stuff-0.7.0.4-mc1.12.2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy appliedenergistics2-rv6-stable-7.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in appliedenergistics2-rv6-stable-7.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy avaritia-1.12.2-3.3.0.37-universal.jar
+[17:35:43] [main/ERROR] [FML]: Unable to read the jar file avaritia-1.12.2-3.3.0.37-universal.jar - ignoring
+java.util.zip.ZipException: error in opening zip file
+	at java.util.zip.ZipFile.open(Native Method) ~[?:1.8.0_252]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:225) ~[?:1.8.0_252]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:155) ~[?:1.8.0_252]
+	at java.util.jar.JarFile.<init>(JarFile.java:166) ~[?:1.8.0_252]
+	at java.util.jar.JarFile.<init>(JarFile.java:130) ~[?:1.8.0_252]
+	at net.minecraftforge.fml.relauncher.CoreModManager.discoverCoreMods(CoreModManager.java:364) [mohist-1.12.2-2d59d5a4-server.jar:?]
+	at net.minecraftforge.fml.relauncher.CoreModManager.handleLaunch(CoreModManager.java:263) [mohist-1.12.2-2d59d5a4-server.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupHome(FMLLaunchHandler.java:109) [mohist-1.12.2-2d59d5a4-server.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.setupServer(FMLLaunchHandler.java:92) [mohist-1.12.2-2d59d5a4-server.jar:?]
+	at net.minecraftforge.fml.relauncher.FMLLaunchHandler.configureForServerLaunch(FMLLaunchHandler.java:62) [mohist-1.12.2-2d59d5a4-server.jar:?]
+	at net.minecraftforge.fml.common.launcher.FMLServerTweaker.injectIntoClassLoader(FMLServerTweaker.java:60) [mohist-1.12.2-2d59d5a4-server.jar:?]
+	at net.minecraft.launchwrapper.Launch.launch(Launch.java:115) [launchwrapper-1.12.jar:?]
+	at net.minecraft.launchwrapper.Launch.main(Launch.java:28) [launchwrapper-1.12.jar:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_252]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_252]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_252]
+	at java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_252]
+	at net.minecraftforge.fml.relauncher.ServerLaunchWrapper.run(ServerLaunchWrapper.java:70) [mohist-1.12.2-2d59d5a4-server.jar:?]
+	at net.minecraftforge.fml.relauncher.ServerLaunchWrapper.main(ServerLaunchWrapper.java:36) [mohist-1.12.2-2d59d5a4-server.jar:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_252]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_252]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_252]
+	at java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_252]
+	at com.mohistmc.MohistMC.main(MohistMC.java:78) [mohist-1.12.2-2d59d5a4-server.jar:1.12.2-2d59d5a]
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy avaritiarecipemaker-1.0.0.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in avaritiarecipemaker-1.0.0.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy baubles-1.12-1.5.2.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in baubles-1.12-1.5.2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy bdlib-1.14.4.1-mc1.12.2.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in bdlib-1.14.4.1-mc1.12.2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy beebetteratbees-0.3.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in beebetteratbees-0.3.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy betterquesting-3.5.329 (1).jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in betterquesting-3.5.329 (1).jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy brandonscore-1.12.2-2.4.20.162-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in brandonscore-1.12.2-2.4.20.162-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy careerbees-0.4.0.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in careerbees-0.4.0.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy chameleon-1.12-4.1.3.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in chameleon-1.12-4.1.3.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy clumps-3.1.2.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in clumps-3.1.2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy codechickenlib-1.12.2-3.2.3.358-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in codechickenlib-1.12.2-3.2.3.358-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy cofhcore-1.12.2-4.6.6.1-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in cofhcore-1.12.2-4.6.6.1-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy CoFHWorld-1.12.2-1.4.0.1-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in CoFHWorld-1.12.2-1.4.0.1-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy crafttweaker2-1.12-4.1.20.700.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in crafttweaker2-1.12-4.1.20.700.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy dailyrewards-1.0.1.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in dailyrewards-1.0.1.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy denseneutroncollectors-1.12.2.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in denseneutroncollectors-1.12.2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy draconic-additions-1.12.2-1.17.0.45-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in draconic-additions-1.12.2-1.17.0.45-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy draconic-evolution-1.12.2-2.3.28.354-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in draconic-evolution-1.12.2-2.3.28.354-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy energyconverters_1.12.2_1.3.7.30.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in energyconverters_1.12.2_1.3.7.30.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy extrautils2-1.12.2-1.9.9.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in extrautils2-1.12.2-1.9.9.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy fastfurnace-1.12.2-1.3.1.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in fastfurnace-1.12.2-1.3.1.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy foamfix-0.10.10.jar
+[17:35:43] [main/DEBUG] [FML]: Instantiating coremod class FoamFixCore
+[17:35:43] [main/TRACE] [FML]: coremod named Do not report to Forge! (If you haven't disabled the FoamFix coremod, try disabling it in the config! Note that this bit of text will still appear.) is loading
+[17:35:43] [main/DEBUG] [FML]: The coremod Do not report to Forge! (If you haven't disabled the FoamFix coremod, try disabling it in the config! Note that this bit of text will still appear.) (pl.asie.foamfix.coremod.FoamFixCore) is not signed!
+[17:35:43] [main/DEBUG] [FML]: Added access transformer class pl.asie.foamfix.coremod.FoamFixAT to enqueued access transformers
+[17:35:43] [main/DEBUG] [FML]: Enqueued coremod Do not report to Forge! (If you haven't disabled the FoamFix coremod, try disabling it in the config! Note that this bit of text will still appear.)
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy forestry_1.12.2-5.8.2.422.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in forestry_1.12.2-5.8.2.422.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy forgelin-continuous-1.9.24.0.jar
+[17:35:43] [main/DEBUG] [FML]: Instantiating coremod class ForgelinPlugin
+[17:35:43] [main/TRACE] [FML]: coremod named Forgelin-Continuous is loading
+[17:35:43] [main/DEBUG] [FML]: The coremod Forgelin-Continuous (io.github.chaosunity.forgelin.preloader.ForgelinPlugin) is not signed!
+[17:35:43] [main/DEBUG] [FML]: Added access transformer class io.github.chaosunity.forgelin.transformer.ForgelinTransformer to enqueued access transformers
+[17:35:43] [main/DEBUG] [FML]: Enqueued coremod Forgelin-Continuous
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy gendustry-1.6.5.8-mc1.12.2.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in gendustry-1.6.5.8-mc1.12.2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy hwyla-1.8.26-b41_1.12.2.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in hwyla-1.8.26-b41_1.12.2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy industrialforegoing-1.12.2-1.11.5-215.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in industrialforegoing-1.12.2-1.11.5-215.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy IndustrialUpgrade-1.12.2-3.3.0.47.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in IndustrialUpgrade-1.12.2-3.3.0.47.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy ironchest_1.12.2_7.0.72.847.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in ironchest_1.12.2_7.0.72.847.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy jei_1.12.2-4.16.1.1012.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in jei_1.12.2-4.16.1.1012.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy jeibees-0.9.0.5-mc1.12.2.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in jeibees-0.9.0.5-mc1.12.2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy journeymap-1.12.2-5.7.1p2.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in journeymap-1.12.2-5.7.1p2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy justenoughenergistics-1.12.2-1.0.8.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in justenoughenergistics-1.12.2-1.0.8.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy mantle-1.12-1.3.3.55.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in mantle-1.12-1.3.3.55.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy moartinkers-0.6.0.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in moartinkers-0.6.0.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy morebees-1.12.2-2.0.1.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in morebees-1.12.2-2.0.1.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy packagedauto-mod-1_12_2.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in packagedauto-mod-1_12_2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy packagedavaritia-mod-1_12_2.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in packagedavaritia-mod-1_12_2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy placebo-1.12.2-1.6.1.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in placebo-1.12.2-1.6.1.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy projectintelligence-1.12.2-1.0.9.28-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in projectintelligence-1.12.2-1.0.9.28-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy redstoneflux-1.12-2.1.1.1-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in redstoneflux-1.12-2.1.1.1-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy SolarFluxReborn-1.12.2-12.4.11.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in SolarFluxReborn-1.12.2-12.4.11.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy standardexpansion-3.4.173 (1).jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in standardexpansion-3.4.173 (1).jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy StorageDrawers-1.12.2-5.4.2.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in StorageDrawers-1.12.2-5.4.2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy taiga-1.12.2-1.3.4.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in taiga-1.12.2-1.3.4.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy tconstruct-1.12.2-2.13.0.183.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in tconstruct-1.12.2-2.13.0.183.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy tesla-core-lib-1.12.2-1.0.15.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in tesla-core-lib-1.12.2-1.0.15.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy ThermalExpansion-1.12.2-5.5.7.1-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in ThermalExpansion-1.12.2-5.5.7.1-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy thermalfoundation-1.12.2-2.6.7.1-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in thermalfoundation-1.12.2-2.6.7.1-universal.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy tinkersjei-1.2.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in tinkersjei-1.2.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy WorldEdit_CUI_FE3_1.12.2_3.0.5.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in WorldEdit_CUI_FE3_1.12.2_3.0.5.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy ImmersiveEngineering-core-0.12-98.jar
+[17:35:43] [main/TRACE] [FML]: Adding ImmersiveEngineering-core-0.12-98.jar to the list of known coremods, it will not be examined again
+[17:35:43] [main/DEBUG] [FML]: Instantiating coremod class IELoadingPlugin
+[17:35:43] [main/DEBUG] [FML]: The coremod IELoadingPlugin (blusunrize.immersiveengineering.common.asm.IELoadingPlugin) is not signed!
+[17:35:43] [main/DEBUG] [FML]: Enqueued coremod IELoadingPlugin
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy immersiveengineering-0.12-98.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in immersiveengineering-0.12-98.jar
+[17:35:43] [main/DEBUG] [FML]: Examining for coremod candidacy jade-0.1.0.jar
+[17:35:43] [main/DEBUG] [FML]: Not found coremod data in jade-0.1.0.jar
+[17:35:43] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
+[17:35:43] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLDeobfTweaker
+[17:35:43] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
+[17:35:43] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
+[17:35:43] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[17:35:43] [main/DEBUG] [FML]: Injecting coremod FMLCorePlugin \{net.minecraftforge.fml.relauncher.FMLCorePlugin\} class transformers
+[17:35:43] [main/TRACE] [FML]: Registering transformer net.minecraftforge.fml.common.asm.transformers.SideTransformer
+[17:35:43] [main/TRACE] [FML]: Registering transformer net.minecraftforge.fml.common.asm.transformers.EventSubscriptionTransformer
+[17:35:43] [main/TRACE] [FML]: Registering transformer net.minecraftforge.fml.common.asm.transformers.EventSubscriberTransformer
+[17:35:43] [main/TRACE] [FML]: Registering transformer net.minecraftforge.fml.common.asm.transformers.SoundEngineFixTransformer
+[17:35:43] [main/DEBUG] [FML]: Injection complete
+[17:35:43] [main/DEBUG] [FML]: Running coremod plugin for FMLCorePlugin \{net.minecraftforge.fml.relauncher.FMLCorePlugin\}
+[17:35:43] [main/DEBUG] [FML]: Running coremod plugin FMLCorePlugin
+[17:35:45] [main/DEBUG] [FML]: Read 1436 binary patches
+[17:35:45] [main/DEBUG] [FML]: Loading deobfuscation resource /deobfuscation_data-1.12.2.lzma with 36076 records
+[17:35:45] [main/DEBUG] [FML]: Coremod plugin class FMLCorePlugin run successfully
+[17:35:45] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[17:35:45] [main/DEBUG] [FML]: Injecting coremod FMLForgePlugin \{net.minecraftforge.classloading.FMLForgePlugin\} class transformers
+[17:35:45] [main/DEBUG] [FML]: Injection complete
+[17:35:45] [main/DEBUG] [FML]: Running coremod plugin for FMLForgePlugin \{net.minecraftforge.classloading.FMLForgePlugin\}
+[17:35:45] [main/DEBUG] [FML]: Running coremod plugin FMLForgePlugin
+[17:35:45] [main/DEBUG] [FML]: Coremod plugin class FMLForgePlugin run successfully
+[17:35:45] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[17:35:45] [main/DEBUG] [FML]: Injecting coremod MohistCorePlugin \{com.mohistmc.forge.MohistCorePlugin\} class transformers
+[17:35:46] [main/TRACE] [FML]: Registering transformer com.mohistmc.forge.SendPacketTransformer
+[17:35:46] [main/TRACE] [FML]: Registering transformer com.mohistmc.bukkit.pluginfix.MyPetTransformer
+[17:35:46] [main/DEBUG] [FML]: Injection complete
+[17:35:46] [main/DEBUG] [FML]: Running coremod plugin for MohistCorePlugin \{com.mohistmc.forge.MohistCorePlugin\}
+[17:35:46] [main/DEBUG] [FML]: Running coremod plugin MohistCorePlugin
+[17:35:46] [main/DEBUG] [FML]: Coremod plugin class MohistCorePlugin run successfully
+[17:35:46] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[17:35:46] [main/DEBUG] [FML]: Injecting coremod Forgelin-Continuous \{io.github.chaosunity.forgelin.preloader.ForgelinPlugin\} class transformers
+[17:35:46] [main/DEBUG] [FML]: Injection complete
+[17:35:46] [main/DEBUG] [FML]: Running coremod plugin for Forgelin-Continuous \{io.github.chaosunity.forgelin.preloader.ForgelinPlugin\}
+[17:35:46] [main/DEBUG] [FML]: Running coremod plugin Forgelin-Continuous
+[17:35:46] [main/DEBUG] [FML]: Coremod plugin class ForgelinPlugin run successfully
+[17:35:46] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLDeobfTweaker
+[17:35:46] [main/DEBUG] [FML]: Loaded 404 rules from AccessTransformer config file forge_at.cfg
+[17:35:46] [main/DEBUG] [FML]: Loaded 20 rules from AccessTransformer config file foamfix_runtime_at.cfg
+[17:35:46] [main/INFO] [Forgelin-Continuous Transformer]: Begin register to-be-transformed classes
+[17:35:46] [main/INFO] [Forgelin-Continuous Transformer]: Skipping registration...
+[17:35:46] [main/INFO] [Forgelin-Continuous Transformer]: Registration for transformation is completed
+[17:35:46] [main/DEBUG] [FML]: Loaded 37 rules from AccessTransformer mod jar file ./mods/draconic-evolution-1.12.2-2.3.28.354-universal.jar!META-INF/DraconicEvolution_at.cfg
+
+[17:35:46] [main/DEBUG] [FML]: Loaded 1 rules from AccessTransformer mod jar file ./mods/journeymap-1.12.2-5.7.1p2.jar!META-INF/journeymap_at.cfg
+
+[17:35:46] [main/DEBUG] [FML]: Loaded 1 rules from AccessTransformer mod jar file ./mods/jade-0.1.0.jar!META-INF/jade_at.cfg
+
+[17:35:46] [main/DEBUG] [FML]: Loaded 28 rules from AccessTransformer mod jar file ./mods/crafttweaker2-1.12-4.1.20.700.jar!META-INF/crafttweaker_at.cfg
+
+[17:35:46] [main/DEBUG] [FML]: Loaded 46 rules from AccessTransformer mod jar file ./mods/codechickenlib-1.12.2-3.2.3.358-universal.jar!META-INF/ccl_at.cfg
+
+[17:35:46] [main/DEBUG] [FML]: Loaded 288 rules from AccessTransformer mod jar file ./mods/IndustrialUpgrade-1.12.2-3.3.0.47.jar!META-INF/tc_at.cfg
+
+[17:35:46] [main/DEBUG] [FML]: Loaded 13 rules from AccessTransformer mod jar file ./mods/jei_1.12.2-4.16.1.1012.jar!META-INF/jei_at.cfg
+
+[17:35:46] [main/DEBUG] [FML]: Loaded 45 rules from AccessTransformer mod jar file ./mods/cofhcore-1.12.2-4.6.6.1-universal.jar!META-INF/cofh_at.cfg
+
+[17:35:46] [main/DEBUG] [FML]: Loaded 3 rules from AccessTransformer mod jar file ./mods/projectintelligence-1.12.2-1.0.9.28-universal.jar!META-INF/ProjectIntelligence_at.cfg
+
+[17:35:46] [main/DEBUG] [FML]: Loaded 29 rules from AccessTransformer mod jar file ./mods/immersiveengineering-0.12-98.jar!META-INF/ImmersiveEngineering_at.cfg
+
+[17:35:46] [main/DEBUG] [FML]: Loaded 2 rules from AccessTransformer mod jar file ./mods/beebetteratbees-0.3.jar!META-INF/beebetteratbees_at.cfg
+
+[17:35:46] [main/DEBUG] [FML]: Loaded 4 rules from AccessTransformer mod jar file ./mods/placebo-1.12.2-1.6.1.jar!META-INF/placebo_at.cfg
+
+[17:35:46] [main/DEBUG] [FML]: Loaded 10 rules from AccessTransformer mod jar file ./mods/forestry_1.12.2-5.8.2.422.jar!META-INF/forestry_at.cfg
+
+[17:35:46] [main/DEBUG] [FML]: Loaded 2 rules from AccessTransformer mod jar file ./mods/appliedenergistics2-rv6-stable-7.jar!META-INF/appeng_at.cfg
+
+[17:35:46] [main/DEBUG] [FML]: Loaded 53 rules from AccessTransformer mod jar file ./mods/brandonscore-1.12.2-2.4.20.162-universal.jar!META-INF/BrandonsCore_at.cfg
+
+[17:35:46] [main/DEBUG] [FML]: Loaded 8 rules from AccessTransformer mod jar file ./mods/mantle-1.12-1.3.3.55.jar!META-INF/mantle_at.cfg
+
+[17:35:46] [main/DEBUG] [FML]: Loaded 1 rules from AccessTransformer mod jar file ./mods/fastfurnace-1.12.2-1.3.1.jar!META-INF/fastfurnace_at.cfg
+
+[17:35:46] [main/DEBUG] [FML]: Loaded 39 rules from AccessTransformer mod jar file ./mods/tconstruct-1.12.2-2.13.0.183.jar!META-INF/tconstruct_at.cfg
+
+[17:35:46] [main/DEBUG] [FML]: Loaded 97 rules from AccessTransformer mod jar file ./mods/extrautils2-1.12.2-1.9.9.jar!META-INF/extrautils2_at.cfg
+
+[17:35:46] [main/DEBUG] [FML]: Loaded 55 rules from AccessTransformer mod jar file ./mods/SolarFluxReborn-1.12.2-12.4.11.jar!META-INF/solarflux_at.cfg
+
+[17:35:46] [main/DEBUG] [FML]: Validating minecraft
+[17:35:46] [main/DEBUG] [FML]: Minecraft validated, launching...
+[17:35:46] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[17:35:46] [main/DEBUG] [FML]: Injecting coremod Do not report to Forge! (If you haven't disabled the FoamFix coremod, try disabling it in the config! Note that this bit of text will still appear.) \{pl.asie.foamfix.coremod.FoamFixCore\} class transformers
+[17:35:46] [main/TRACE] [FML]: Registering transformer pl.asie.foamfix.coremod.FoamFixTransformer
+[17:35:46] [main/DEBUG] [FML]: Injection complete
+[17:35:46] [main/DEBUG] [FML]: Running coremod plugin for Do not report to Forge! (If you haven't disabled the FoamFix coremod, try disabling it in the config! Note that this bit of text will still appear.) \{pl.asie.foamfix.coremod.FoamFixCore\}
+[17:35:46] [main/DEBUG] [FML]: Running coremod plugin Do not report to Forge! (If you haven't disabled the FoamFix coremod, try disabling it in the config! Note that this bit of text will still appear.)
+[17:35:47] [main/DEBUG] [FML]: Coremod plugin class FoamFixCore run successfully
+[17:35:47] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[17:35:47] [main/DEBUG] [FML]: Injecting coremod IELoadingPlugin \{blusunrize.immersiveengineering.common.asm.IELoadingPlugin\} class transformers
+[17:35:47] [main/TRACE] [FML]: Registering transformer blusunrize.immersiveengineering.common.asm.IEClassTransformer
+[17:35:47] [main/DEBUG] [FML]: Injection complete
+[17:35:47] [main/DEBUG] [FML]: Running coremod plugin for IELoadingPlugin \{blusunrize.immersiveengineering.common.asm.IELoadingPlugin\}
+[17:35:47] [main/DEBUG] [FML]: Running coremod plugin IELoadingPlugin
+[17:35:47] [main/DEBUG] [FML]: Coremod plugin class IELoadingPlugin run successfully
+[17:35:47] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.TerminalTweaker
+[17:35:47] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.TerminalTweaker
+[17:35:47] [main/INFO] [STDOUT]: [pl.asie.foamfix.coremod.FoamFixTransformer:spliceClasses:101]: Added INTERFACE: pl/asie/foamfix/coremod/patches/IFoamFixWorldRemovable
+[17:35:47] [main/INFO] [STDOUT]: [pl.asie.foamfix.coremod.FoamFixTransformer:spliceClasses:141]: Added METHOD: net.minecraft.world.World.foamfix_removeUnloadedEntities
+[17:35:47] [main/INFO] [LaunchWrapper]: Launching wrapped minecraft {net.minecraft.server.MinecraftServer}
+[17:35:51] [main/DEBUG] [FML]: Creating vanilla freeze snapshot
+[17:35:51] [main/DEBUG] [FML]: Vanilla freeze snapshot created
+[17:35:52] [Server thread/INFO] [Mohist]: Starting minecraft server version 1.12.2
+[17:35:52] [Server thread/INFO] [FML]: MinecraftForge v14.23.5.2860 `Initialized
+[17:35:52] [Server thread/INFO] [FML]: Starts to replace vanilla recipe ingredients with ore ingredients
+[17:35:58] [Server thread/INFO] [FML]: Replaced 1 227 ore ingredients
+[17:35:58] [Server thread/DEBUG] [FML]: File /Users/admin/Desktop/Minecraft_serv/config/injectedDependencies.json not found. No dependencies injected
+[17:35:58] [Server thread/DEBUG] [FML]: Building injected Mod Containers [net.minecraftforge.fml.common.FMLContainer, net.minecraftforge.common.ForgeModContainer, pl.asie.foamfix.coremod.FoamFixCoreContainer]
+[17:35:58] [Server thread/DEBUG] [FML]: Attempting to load mods contained in the minecraft jar file and associated classes
+[17:35:58] [Server thread/DEBUG] [FML]: Found a minecraft related file at /Users/admin/Desktop/Minecraft_serv/mohist-1.12.2-2d59d5a4-server.jar, examining for mod candidates
+[17:35:58] [Server thread/DEBUG] [FML]: Found a minecraft related file at /Users/admin/Desktop/Minecraft_serv/libraries/com/googlecode/json-simple/json-simple/1.1.1/json-simple-1.1.1.jar, examining for mod candidates
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/com/typesafe/akka/akka-actor_2.11/2.3.3/akka-actor_2.11-2.3.3.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/com/typesafe/config/1.3.1/config-1.3.1.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a minecraft related file at /Users/admin/Desktop/Minecraft_serv/libraries/commons-lang/commons-lang/2.6/commons-lang-2.6.jar, examining for mod candidates
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/java3d/vecmath/1.5.2/vecmath-1.5.2.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/jline/jline/2.13/jline-2.13.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/lzma/lzma/0.0.1/lzma-0.0.1.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/mysql/mysql-connector-java/5.1.46/mysql-connector-java-5.1.46.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/net/java/dev/jna/jna/4.4.0/jna-4.4.0.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/net/md-5/bungeecord-chat/1.12-SNAPSHOT/bungeecord-chat-1.12-SNAPSHOT.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/net/md-5/SpecialSource/1.8.5/SpecialSource-1.8.5.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/net/minecraft/launchwrapper/1.12/launchwrapper-1.12.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/net/sf/jopt-simple/jopt-simple/5.0.3/jopt-simple-5.0.3.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/net/sf/trove4j/trove4j/3.0.3/trove4j-3.0.3.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/org/apache/commons/commons-lang3/3.5/commons-lang3-3.5.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a minecraft related file at /Users/admin/Desktop/Minecraft_serv/libraries/org/apache/maven/maven-artifact/3.5.3/maven-artifact-3.5.3.jar, examining for mod candidates
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/org/jline/jline/3.5.1/jline-3.5.1.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a minecraft related file at /Users/admin/Desktop/Minecraft_serv/libraries/org/ow2/asm/asm-debug-all/5.2/asm-debug-all-5.2.jar, examining for mod candidates
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/org/scala-lang/plugins/scala-continuations-library_2.11/1.0.2_mc/scala-continuations-library_2.11-1.0.2_mc.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/org/scala-lang/plugins/scala-continuations-plugin_2.11.1/1.0.2_mc/scala-continuations-plugin_2.11.1-1.0.2_mc.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/org/scala-lang/scala-actors-migration_2.11/1.1.0/scala-actors-migration_2.11-1.1.0.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/org/scala-lang/scala-compiler/2.11.1/scala-compiler-2.11.1.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/org/scala-lang/scala-library/2.11.1/scala-library-2.11.1.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/org/scala-lang/scala-parser-combinators_2.11/1.0.1/scala-parser-combinators_2.11-1.0.1.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/org/scala-lang/scala-reflect/2.11.1/scala-reflect-2.11.1.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/org/scala-lang/scala-swing_2.11/1.0.1/scala-swing_2.11-1.0.1.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/org/scala-lang/scala-xml_2.11/1.0.2/scala-xml_2.11-1.0.2.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/org/xerial/sqlite-jdbc/3.21.0.1/sqlite-jdbc-3.21.0.1.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/org/yaml/snakeyaml/1.19/snakeyaml-1.19.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a minecraft related file at /Users/admin/Desktop/Minecraft_serv/libraries/org/slf4j/slf4j-api/1.7.30/slf4j-api-1.7.30.jar, examining for mod candidates
+[17:35:58] [Server thread/DEBUG] [FML]: Found a minecraft related file at /Users/admin/Desktop/Minecraft_serv/libraries/org/slf4j/slf4j-nop/1.7.30/slf4j-nop-1.7.30.jar, examining for mod candidates
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/io/netty/netty-all/4.1.24.Final/netty-all-4.1.24.Final.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/org/apache/logging/log4j/log4j-api/2.17.1/log4j-api-2.17.1.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/libraries/org/apache/logging/log4j/log4j-core/2.17.1/log4j-core-2.17.1.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a minecraft related file at /Users/admin/Desktop/Minecraft_serv/libraries/net/minecraft/1.12.2/minecraft_server.1.12.2.jar, examining for mod candidates
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/./mods/foamfix-0.10.10.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/./mods/forgelin-continuous-1.9.24.0.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping known library file /Users/admin/Desktop/Minecraft_serv/./mods/memory_repo/blusunrize/ImmersiveEngineering-core/0.12-98/ImmersiveEngineering-core-0.12-98.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Minecraft jar mods loaded successfully
+[17:35:58] [Server thread/INFO] [FML]: Searching /Users/admin/Desktop/Minecraft_serv/./mods for mods
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding extrautils2-1.12.2-1.9.9.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding moartinkers-0.6.0.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding IndustrialUpgrade-1.12.2-3.3.0.47.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding morebees-1.12.2-2.0.1.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding industrialforegoing-1.12.2-1.11.5-215.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding brandonscore-1.12.2-2.4.20.162-universal.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding gendustry-1.6.5.8-mc1.12.2.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding journeymap-1.12.2-5.7.1p2.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding 1.12.2-.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding tesla-core-lib-1.12.2-1.0.15.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding jei_1.12.2-4.16.1.1012.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding cofhcore-1.12.2-4.6.6.1-universal.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding taiga-1.12.2-1.3.4.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding clumps-3.1.2.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding StorageDrawers-1.12.2-5.4.2.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding ThermalExpansion-1.12.2-5.5.7.1-universal.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding ironchest_1.12.2_7.0.72.847.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding tconstruct-1.12.2-2.13.0.183.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding mantle-1.12-1.3.3.55.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding draconic-additions-1.12.2-1.17.0.45-universal.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding justenoughenergistics-1.12.2-1.0.8.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding placebo-1.12.2-1.6.1.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding fastfurnace-1.12.2-1.3.1.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding avaritia-1.12.2-3.3.0.37-universal.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding forestry_1.12.2-5.8.2.422.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding avaritiarecipemaker-1.0.0.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding CoFHWorld-1.12.2-1.4.0.1-universal.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding redstoneflux-1.12-2.1.1.1-universal.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding ae2stuff-0.7.0.4-mc1.12.2.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding forgelin-continuous-1.9.24.0.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding packagedauto-mod-1_12_2.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding crafttweaker2-1.12-4.1.20.700.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding denseneutroncollectors-1.12.2.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding dailyrewards-1.0.1.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding immersiveengineering-0.12-98.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding bdlib-1.14.4.1-mc1.12.2.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding SolarFluxReborn-1.12.2-12.4.11.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding standardexpansion-3.4.173 (1).jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding appliedenergistics2-rv6-stable-7.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding beebetteratbees-0.3.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding packagedavaritia-mod-1_12_2.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding betterquesting-3.5.329 (1).jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding foamfix-0.10.10.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding jade-0.1.0.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding energyconverters_1.12.2_1.3.7.30.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding chameleon-1.12-4.1.3.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding codechickenlib-1.12.2-3.2.3.358-universal.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding careerbees-0.4.0.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding baubles-1.12-1.5.2.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding WorldEdit_CUI_FE3_1.12.2_3.0.5.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding projectintelligence-1.12.2-1.0.9.28-universal.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding draconic-evolution-1.12.2-2.3.28.354-universal.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding jeibees-0.9.0.5-mc1.12.2.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding hwyla-1.8.26-b41_1.12.2.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding tinkersjei-1.2.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]:   Adding thermalfoundation-1.12.2-2.6.7.1-universal.jar to the mod list
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file 1.12.2-.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file ae2stuff-0.7.0.4-mc1.12.2.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file appliedenergistics2-rv6-stable-7.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file avaritia-1.12.2-3.3.0.37-universal.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file avaritiarecipemaker-1.0.0.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file baubles-1.12-1.5.2.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file bdlib-1.14.4.1-mc1.12.2.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file beebetteratbees-0.3.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file betterquesting-3.5.329 (1).jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file brandonscore-1.12.2-2.4.20.162-universal.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file careerbees-0.4.0.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file chameleon-1.12-4.1.3.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file clumps-3.1.2.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file codechickenlib-1.12.2-3.2.3.358-universal.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file cofhcore-1.12.2-4.6.6.1-universal.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file CoFHWorld-1.12.2-1.4.0.1-universal.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file crafttweaker2-1.12-4.1.20.700.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file dailyrewards-1.0.1.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file denseneutroncollectors-1.12.2.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file draconic-additions-1.12.2-1.17.0.45-universal.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file draconic-evolution-1.12.2-2.3.28.354-universal.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file energyconverters_1.12.2_1.3.7.30.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file extrautils2-1.12.2-1.9.9.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file fastfurnace-1.12.2-1.3.1.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file foamfix-0.10.10.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file forestry_1.12.2-5.8.2.422.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file forgelin-continuous-1.9.24.0.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file gendustry-1.6.5.8-mc1.12.2.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file hwyla-1.8.26-b41_1.12.2.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file industrialforegoing-1.12.2-1.11.5-215.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file IndustrialUpgrade-1.12.2-3.3.0.47.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file ironchest_1.12.2_7.0.72.847.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file jei_1.12.2-4.16.1.1012.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file jeibees-0.9.0.5-mc1.12.2.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file journeymap-1.12.2-5.7.1p2.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file justenoughenergistics-1.12.2-1.0.8.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file mantle-1.12-1.3.3.55.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file moartinkers-0.6.0.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file morebees-1.12.2-2.0.1.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file packagedauto-mod-1_12_2.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file packagedavaritia-mod-1_12_2.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file placebo-1.12.2-1.6.1.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file projectintelligence-1.12.2-1.0.9.28-universal.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file redstoneflux-1.12-2.1.1.1-universal.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file SolarFluxReborn-1.12.2-12.4.11.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file standardexpansion-3.4.173 (1).jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file StorageDrawers-1.12.2-5.4.2.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file taiga-1.12.2-1.3.4.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file tconstruct-1.12.2-2.13.0.183.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file tesla-core-lib-1.12.2-1.0.15.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file ThermalExpansion-1.12.2-5.5.7.1-universal.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file thermalfoundation-1.12.2-2.6.7.1-universal.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file tinkersjei-1.2.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file WorldEdit_CUI_FE3_1.12.2_3.0.5.jar
+[17:35:58] [Server thread/TRACE] [FML]: Skipping already parsed coremod or tweaker ImmersiveEngineering-core-0.12-98.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file immersiveengineering-0.12-98.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Found a candidate zip or jar file jade-0.1.0.jar
+[17:35:58] [Server thread/DEBUG] [FML]: Examining file mohist-1.12.2-2d59d5a4-server.jar for potential mods
+[17:35:58] [Server thread/DEBUG] [FML]: The mod container mohist-1.12.2-2d59d5a4-server.jar appears to be missing an mcmod.info file
+[17:35:58] [Server thread/DEBUG] [FML]: Examining file json-simple-1.1.1.jar for potential mods
+[17:35:58] [Server thread/DEBUG] [FML]: The mod container json-simple-1.1.1.jar appears to be missing an mcmod.info file
+[17:35:58] [Server thread/DEBUG] [FML]: Examining file commons-lang-2.6.jar for potential mods
+[17:35:58] [Server thread/DEBUG] [FML]: The mod container commons-lang-2.6.jar appears to be missing an mcmod.info file
+[17:35:58] [Server thread/DEBUG] [FML]: Examining file maven-artifact-3.5.3.jar for potential mods
+[17:35:58] [Server thread/DEBUG] [FML]: The mod container maven-artifact-3.5.3.jar appears to be missing an mcmod.info file
+[17:35:58] [Server thread/DEBUG] [FML]: Examining file asm-debug-all-5.2.jar for potential mods
+[17:35:58] [Server thread/DEBUG] [FML]: The mod container asm-debug-all-5.2.jar appears to be missing an mcmod.info file
+[17:35:58] [Server thread/DEBUG] [FML]: Examining file slf4j-api-1.7.30.jar for potential mods
+[17:35:58] [Server thread/DEBUG] [FML]: The mod container slf4j-api-1.7.30.jar appears to be missing an mcmod.info file
+[17:35:58] [Server thread/DEBUG] [FML]: Examining file slf4j-nop-1.7.30.jar for potential mods
+[17:35:58] [Server thread/DEBUG] [FML]: The mod container slf4j-nop-1.7.30.jar appears to be missing an mcmod.info file
+[17:35:58] [Server thread/DEBUG] [FML]: Examining file minecraft_server.1.12.2.jar for potential mods
+[17:35:58] [Server thread/DEBUG] [FML]: The mod container minecraft_server.1.12.2.jar appears to be missing an mcmod.info file
+[17:35:59] [Server thread/DEBUG] [FML]: Examining file 1.12.2-.jar for potential mods
+[17:35:59] [Server thread/TRACE] [FML]: Located mcmod.info file in file 1.12.2-.jar
+[17:35:59] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (extracells.ExtraCells) - loading
+[17:35:59] [Server thread/TRACE] [FML]: Parsed dependency info for extracells: Requirements: [appliedenergistics2] After:[waila, appliedenergistics2] Before:[]
+[17:35:59] [Server thread/DEBUG] [FML]: Examining file ae2stuff-0.7.0.4-mc1.12.2.jar for potential mods
+[17:35:59] [Server thread/TRACE] [FML]: Located mcmod.info file in file ae2stuff-0.7.0.4-mc1.12.2.jar
+[17:35:59] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (net.bdew.ae2stuff.AE2Stuff) - loading
+[17:35:59] [Server thread/TRACE] [FML]: Parsed dependency info for ae2stuff: Requirements: [appliedenergistics2, bdlib@[1.14.3.9,)] After:[appliedenergistics2, bdlib@[1.14.3.9,)] Before:[]
+[17:35:59] [Server thread/DEBUG] [FML]: Examining file appliedenergistics2-rv6-stable-7.jar for potential mods
+[17:35:59] [Server thread/TRACE] [FML]: Located mcmod.info file in file appliedenergistics2-rv6-stable-7.jar
+[17:35:59] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (appeng.core.AppEng) - loading
+[17:35:59] [Server thread/TRACE] [FML]: Parsed dependency info for appliedenergistics2: Requirements: [forge@[14.23.5.2768,15.0.0.0)] After:[forge@[14.23.5.2768,15.0.0.0), ctm@[MC1.12.2-0.3.1.16,)] Before:[]
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file avaritia-1.12.2-3.3.0.37-universal.jar for potential mods
+[17:36:00] [Server thread/WARN] [FML]: Zip file avaritia-1.12.2-3.3.0.37-universal.jar failed to read properly, it will be ignored
+java.util.zip.ZipException: error in opening zip file
+	at java.util.zip.ZipFile.open(Native Method) ~[?:1.8.0_252]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:225) ~[?:1.8.0_252]
+	at java.util.zip.ZipFile.<init>(ZipFile.java:155) ~[?:1.8.0_252]
+	at java.util.jar.JarFile.<init>(JarFile.java:166) ~[?:1.8.0_252]
+	at java.util.jar.JarFile.<init>(JarFile.java:130) ~[?:1.8.0_252]
+	at net.minecraftforge.fml.common.discovery.JarDiscoverer.discover(JarDiscoverer.java:52) [JarDiscoverer.class:?]
+	at net.minecraftforge.fml.common.discovery.ContainerType.findMods(ContainerType.java:46) [ContainerType.class:?]
+	at net.minecraftforge.fml.common.discovery.ModCandidate.explore(ModCandidate.java:72) [ModCandidate.class:?]
+	at net.minecraftforge.fml.common.discovery.ModDiscoverer.identifyMods(ModDiscoverer.java:92) [ModDiscoverer.class:?]
+	at net.minecraftforge.fml.common.Loader.identifyMods(Loader.java:443) [Loader.class:?]
+	at net.minecraftforge.fml.common.Loader.loadMods(Loader.java:583) [Loader.class:?]
+	at net.minecraftforge.fml.server.FMLServerHandler.beginServerLoading(FMLServerHandler.java:101) [FMLServerHandler.class:?]
+	at net.minecraftforge.fml.common.FMLCommonHandler.onServerStart(FMLCommonHandler.java:331) [FMLCommonHandler.class:?]
+	at net.minecraft.server.dedicated.DedicatedServer.func_71197_b(DedicatedServer.java:167) [nz.class:?]
+	at net.minecraft.server.MinecraftServer.run(MinecraftServer.java:590) [MinecraftServer.class:?]
+	at java.lang.Thread.run(Thread.java:748) [?:1.8.0_252]
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file avaritiarecipemaker-1.0.0.jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file avaritiarecipemaker-1.0.0.jar
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (io.github.techdweebgaming.avaritiarecipemaker.AvaritiaRecipeMaker) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for avaritiarecipemaker: Requirements: [] After:[] Before:[]
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file baubles-1.12-1.5.2.jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file baubles-1.12-1.5.2.jar
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (baubles.common.Baubles) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for baubles: Requirements: [forge@[14.21.0.2348,)] After:[forge@[14.21.0.2348,)] Before:[]
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file bdlib-1.14.4.1-mc1.12.2.jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file bdlib-1.14.4.1-mc1.12.2.jar
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (net.bdew.lib.BdLib) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for bdlib: Requirements: [] After:[] Before:[]
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file beebetteratbees-0.3.jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file beebetteratbees-0.3.jar
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file betterquesting-3.5.329 (1).jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file betterquesting-3.5.329 (1).jar
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (betterquesting.core.BetterQuesting) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for betterquesting: Requirements: [] After:[] Before:[]
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file brandonscore-1.12.2-2.4.20.162-universal.jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file brandonscore-1.12.2-2.4.20.162-universal.jar
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (com.brandon3055.brandonscore.BrandonsCore) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for brandonscore: Requirements: [redstoneflux, codechickenlib@[3.2.0,)] After:[codechickenlib@[3.2.0,), redstoneflux] Before:[]
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file careerbees-0.4.0.jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file careerbees-0.4.0.jar
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (com.rwtema.careerbees.BeeMod) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for careerbees: Requirements: [forestry] After:[forestry] Before:[]
+[17:36:00] [Server thread/INFO] [FML]: Mod careerbees is missing the required element 'name'. Substituting careerbees
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file chameleon-1.12-4.1.3.jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file chameleon-1.12-4.1.3.jar
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (com.jaquadro.minecraft.chameleon.Chameleon) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Using mcmod dependency info for chameleon: [forge] [] []
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file clumps-3.1.2.jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file clumps-3.1.2.jar
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (com.blamejared.clumps.Clumps) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for clumps: Requirements: [] After:[] Before:[]
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file codechickenlib-1.12.2-3.2.3.358-universal.jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file codechickenlib-1.12.2-3.2.3.358-universal.jar
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (codechicken.lib.CodeChickenLib) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for codechickenlib: Requirements: [forge@[14.23.4.2718,)] After:[forge@[14.23.4.2718,)] Before:[]
+[17:36:00] [Server thread/DEBUG] [FML]: Attempting to load the file version.properties from codechickenlib-1.12.2-3.2.3.358-universal.jar to locate a version number for mod codechickenlib
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file cofhcore-1.12.2-4.6.6.1-universal.jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file cofhcore-1.12.2-4.6.6.1-universal.jar
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (cofh.CoFHCore) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for cofhcore: Requirements: [forge@[14.23.4.2705,15.0.0.0), redstoneflux@[2.1.0,2.2.0)] After:[forge@[14.23.4.2705,15.0.0.0), redstoneflux@[2.1.0,2.2.0)] Before:[]
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file CoFHWorld-1.12.2-1.4.0.1-universal.jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file CoFHWorld-1.12.2-1.4.0.1-universal.jar
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (cofh.cofhworld.CoFHWorld) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for cofhworld: Requirements: [forge@[14.23.3.2655,15.0.0.0)] After:[forge@[14.23.3.2655,15.0.0.0)] Before:[]
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file crafttweaker2-1.12-4.1.20.700.jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file crafttweaker2-1.12-4.1.20.700.jar
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (com.blamejared.ctgui.MTRecipe) - loading
+[17:36:00] [Server thread/INFO] [FML]: Disabling mod ctgui it is client side only.
+[17:36:00] [Server thread/DEBUG] [FML]: Skipping mod com.blamejared.ctgui.MTRecipe, container opted to not load.
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (crafttweaker.mc1120.CraftTweaker) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for crafttweaker: Requirements: [] After:[] Before:[jei]
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (crafttweaker.mods.jei.JEIMod) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for crafttweakerjei: Requirements: [] After:[jei@[4.12.0,)] Before:[]
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file dailyrewards-1.0.1.jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file dailyrewards-1.0.1.jar
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (ua.uacraft.dailyrewards.DailyRewardsMod) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for dailyrewards: Requirements: [] After:[] Before:[]
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file denseneutroncollectors-1.12.2.jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file denseneutroncollectors-1.12.2.jar
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (com.tfar.denseneutroncollectors.DenseNeutronCollectors) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for denseneutroncollectors: Requirements: [] After:[avaritia] Before:[]
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file draconic-additions-1.12.2-1.17.0.45-universal.jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file draconic-additions-1.12.2-1.17.0.45-universal.jar
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (net.foxmcloud.draconicadditions.DraconicAdditions) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for draconicadditions: Requirements: [baubles, draconicevolution] After:[draconicevolution, baubles] Before:[]
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file draconic-evolution-1.12.2-2.3.28.354-universal.jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file draconic-evolution-1.12.2-2.3.28.354-universal.jar
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (com.brandon3055.draconicevolution.DraconicEvolution) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for draconicevolution: Requirements: [brandonscore@[2.4.19,)] After:[thermalfoundation, brandonscore@[2.4.19,)] Before:[thermalexpansion]
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file energyconverters_1.12.2_1.3.7.30.jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file energyconverters_1.12.2_1.3.7.30.jar
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (net.xalcon.energyconverters.EnergyConverters) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for energyconverters: Requirements: [] After:[] Before:[]
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file extrautils2-1.12.2-1.9.9.jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file extrautils2-1.12.2-1.9.9.jar
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (com.rwtema.extrautils2.ExtraUtils2) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for extrautils2: Requirements: [] After:[tconstruct] Before:[]
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file fastfurnace-1.12.2-1.3.1.jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file fastfurnace-1.12.2-1.3.1.jar
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (shadows.fastfurnace.FastFurnace) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for fastfurnace: Requirements: [] After:[] Before:[]
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file foamfix-0.10.10.jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file foamfix-0.10.10.jar
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (pl.asie.foamfix.FoamFix) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for foamfix: Requirements: [forge@[14.23.3.2673,)] After:[] Before:[]
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file forestry_1.12.2-5.8.2.422.jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file forestry_1.12.2-5.8.2.422.jar
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (forestry.Forestry) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for forestry: Requirements: [forge@[14.23.5.2847,)] After:[forge@[14.23.5.2847,), jei@[4.12.0.0,), ic2, natura, toughasnails, techreborn, buildcraftenergy] Before:[binniecore@[2.5.1.184,)]
+[17:36:00] [Server thread/DEBUG] [FML]: Examining file forgelin-continuous-1.9.24.0.jar for potential mods
+[17:36:00] [Server thread/TRACE] [FML]: Located mcmod.info file in file forgelin-continuous-1.9.24.0.jar
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (io.github.chaosunity.forgelin.Forgelin) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Using custom language adapter io.github.chaosunity.forgelin.KotlinAdapter for io.github.chaosunity.forgelin.Forgelin (modid: forgelin_continuous)
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for forgelin_continuous: Requirements: [] After:[] Before:[]
+[17:36:00] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (net.shadowfacts.forgelin.Forgelin) - loading
+[17:36:00] [Server thread/TRACE] [FML]: Using custom language adapter net.shadowfacts.forgelin.KotlinAdapter for net.shadowfacts.forgelin.Forgelin (modid: forgelin)
+[17:36:00] [Server thread/TRACE] [FML]: Parsed dependency info for forgelin: Requirements: [] After:[] Before:[]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file gendustry-1.6.5.8-mc1.12.2.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file gendustry-1.6.5.8-mc1.12.2.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (net.bdew.gendustry.Gendustry) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for gendustry: Requirements: [forestry, bdlib@[1.14.3.9,)] After:[forestry, ic2, redstoneflux, tesla, bdlib@[1.14.3.9,)] Before:[]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file hwyla-1.8.26-b41_1.12.2.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file hwyla-1.8.26-b41_1.12.2.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (mcp.mobius.waila.Waila) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for waila: Requirements: [] After:[] Before:[]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file industrialforegoing-1.12.2-1.11.5-215.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file industrialforegoing-1.12.2-1.11.5-215.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (com.buuz135.industrial.IndustrialForegoing) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for industrialforegoing: Requirements: [teslacorelib@[1.0.15,), forge@[14.23.1.2594,)] After:[forge@[14.23.1.2594,), teslacorelib@[1.0.15,)] Before:[]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file IndustrialUpgrade-1.12.2-3.3.0.47.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file IndustrialUpgrade-1.12.2-3.3.0.47.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (com.denfop.IUCore) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for industrialupgrade: Requirements: [] After:[placebo, thuttech, thutcore, cofhcore] Before:[nuclearcraft, exnihilocreatio, crafttweaker]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file ironchest_1.12.2_7.0.72.847.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file ironchest_1.12.2_7.0.72.847.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (cpw.mods.ironchest.IronChest) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for ironchest: Requirements: [forge@[14.21.0.2359,)] After:[forge@[14.21.0.2359,)] Before:[]
+[17:36:01] [Server thread/DEBUG] [FML]: Attempting to load the file version.properties from ironchest_1.12.2_7.0.72.847.jar to locate a version number for mod ironchest
+[17:36:01] [Server thread/DEBUG] [FML]: Found version null for mod ironchest in version.properties, using
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file jei_1.12.2-4.16.1.1012.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file jei_1.12.2-4.16.1.1012.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (mezz.jei.JustEnoughItems) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for jei: Requirements: [forge@[14.23.5.2816,)] After:[forge@[14.23.5.2816,)] Before:[]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file jeibees-0.9.0.5-mc1.12.2.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file jeibees-0.9.0.5-mc1.12.2.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (net.bdew.jeibees.JEIBees) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for jeibees: Requirements: [forestry, jei] After:[forestry, jei] Before:[]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file journeymap-1.12.2-5.7.1p2.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file journeymap-1.12.2-5.7.1p2.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (journeymap.common.Journeymap) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Using mcmod dependency info for journeymap: [] [Forge@[14.23.5.2768,)] []
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file justenoughenergistics-1.12.2-1.0.8.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file justenoughenergistics-1.12.2-1.0.8.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (p455w0rd.jee.JustEnoughEnergistics) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for jee: Requirements: [appliedenergistics2@[rv6-stable-6,), jei@[4.14.3.242,)] After:[appliedenergistics2@[rv6-stable-6,), jei@[4.14.3.242,)] Before:[]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file mantle-1.12-1.3.3.55.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file mantle-1.12-1.3.3.55.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (slimeknights.mantle.Mantle) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for mantle: Requirements: [forge@[14.21.1.2387,)] After:[forge@[14.21.1.2387,)] Before:[]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file moartinkers-0.6.0.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file moartinkers-0.6.0.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (com.bartz24.moartinkers.MoarTinkers) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for moartinkers: Requirements: [tconstruct] After:[tconstruct, appliedenergistics2, bigreactors, refinedstorage, draconicevolution, extrautils2, projecte, environmentaltech] Before:[]
+[17:36:01] [Server thread/DEBUG] [FML]: Attempting to load the file version.properties from moartinkers-0.6.0.jar to locate a version number for mod moartinkers
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file morebees-1.12.2-2.0.1.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file morebees-1.12.2-2.0.1.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (com.tencao.morebees.MBCore) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for morebees: Requirements: [forestry@[5.8,), forge@[14.23.4,), forgelin@[1.7,)] After:[forge@[14.23.4,), forgelin@[1.7,), forestry@[5.8,)] Before:[]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file packagedauto-mod-1_12_2.jar for potential mods
+[17:36:01] [Server thread/DEBUG] [FML]: The mod container packagedauto-mod-1_12_2.jar appears to be missing an mcmod.info file
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (thelm.packagedauto.PackagedAuto) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for packagedauto: Requirements: [] After:[] Before:[]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file packagedavaritia-mod-1_12_2.jar for potential mods
+[17:36:01] [Server thread/DEBUG] [FML]: The mod container packagedavaritia-mod-1_12_2.jar appears to be missing an mcmod.info file
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (thelm.packagedavaritia.PackagedAvaritia) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for packagedavaritia: Requirements: [packagedauto@[1.12.2-1.0.1.3,1.12.2-2.0.0.0), avaritia] After:[packagedauto@[1.12.2-1.0.1.3,1.12.2-2.0.0.0), avaritia] Before:[]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file placebo-1.12.2-1.6.1.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file placebo-1.12.2-1.6.1.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (shadows.placebo.Placebo) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for placebo: Requirements: [] After:[] Before:[]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file projectintelligence-1.12.2-1.0.9.28-universal.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file projectintelligence-1.12.2-1.0.9.28-universal.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (com.brandon3055.projectintelligence.ProjectIntelligence) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for projectintelligence: Requirements: [brandonscore@[2.4.17,)] After:[brandonscore@[2.4.17,)] Before:[nei]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file redstoneflux-1.12-2.1.1.1-universal.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file redstoneflux-1.12-2.1.1.1-universal.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (cofh.redstoneflux.RedstoneFlux) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for redstoneflux: Requirements: [] After:[] Before:[]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file SolarFluxReborn-1.12.2-12.4.11.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file SolarFluxReborn-1.12.2-12.4.11.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (tk.zeitheron.solarflux.SolarFlux) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for solarflux: Requirements: [] After:[thaumcraft@[6.1.BETA26,), avaritia@[3.3.0,), draconicevolution@[2.3.18,)] Before:[]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file standardexpansion-3.4.173 (1).jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file standardexpansion-3.4.173 (1).jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (bq_standard.core.BQ_Standard) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Using mcmod dependency info for bq_standard: [betterquesting] [betterquesting, jei] []
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file StorageDrawers-1.12.2-5.4.2.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file StorageDrawers-1.12.2-5.4.2.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (com.jaquadro.minecraft.storagedrawers.StorageDrawers) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Using mcmod dependency info for storagedrawers: [forge, chameleon] [chameleon] []
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file taiga-1.12.2-1.3.4.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file taiga-1.12.2-1.3.4.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (com.sosnitzka.taiga.TAIGA) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for taiga: Requirements: [mantle@[1.10.2-1.0.0,), tconstruct@[1.10.2-2.5.0,)] After:[tconstruct@[1.10.2-2.5.0,), mantle@[1.10.2-1.0.0,)] Before:[]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file tconstruct-1.12.2-2.13.0.183.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file tconstruct-1.12.2-2.13.0.183.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (slimeknights.tconstruct.TConstruct) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for tconstruct: Requirements: [mantle@[1.12-1.3.3.49,), forge@[14.23.1.2577,)] After:[forge@[14.23.1.2577,), mantle@[1.12-1.3.3.49,), jei@[4.8,), chisel, quark@[r1.6-177,)] Before:[taiga@(1.3.0,)]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file tesla-core-lib-1.12.2-1.0.15.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file tesla-core-lib-1.12.2-1.0.15.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (net.ndrei.teslacorelib.TeslaCoreLib) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Using custom language adapter net.shadowfacts.forgelin.KotlinAdapter for net.ndrei.teslacorelib.TeslaCoreLib (modid: teslacorelib)
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for teslacorelib: Requirements: [forgelin@[1.6.0,), forge@[14.23.3.2655,)] After:[forgelin@[1.6.0,), forge@[14.23.3.2655,), tesla, redstoneflux, buildcraftlib, mekanism] Before:[]
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (net.ndrei.teslacorelib.TeslaCoreRegistries) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Using custom language adapter net.shadowfacts.forgelin.KotlinAdapter for net.ndrei.teslacorelib.TeslaCoreRegistries (modid: teslacorelib_registries)
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for teslacorelib_registries: Requirements: [forgelin@[1.6.0,), forge@[14.23.3.2655,)] After:[forgelin@[1.6.0,), forge@[14.23.3.2655,), *] Before:[]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file ThermalExpansion-1.12.2-5.5.7.1-universal.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file ThermalExpansion-1.12.2-5.5.7.1-universal.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (cofh.thermalexpansion.ThermalExpansion) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for thermalexpansion: Requirements: [cofhcore@[4.6.0,4.7.0), codechickenlib@[3.1.7,), thermalfoundation@[2.6.0,2.7.0)] After:[cofhcore@[4.6.0,4.7.0), thermalfoundation@[2.6.0,2.7.0), codechickenlib@[3.1.7,)] Before:[enderio]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file thermalfoundation-1.12.2-2.6.7.1-universal.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file thermalfoundation-1.12.2-2.6.7.1-universal.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (cofh.thermalfoundation.ThermalFoundation) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for thermalfoundation: Requirements: [cofhworld@[1.2.0,2.0.0), cofhcore@[4.6.0,4.7.0)] After:[cofhcore@[4.6.0,4.7.0), cofhworld@[1.2.0,2.0.0)] Before:[enderio, immersiveengineering]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file tinkersjei-1.2.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file tinkersjei-1.2.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (com.possibletriangle.tinkersjei.TinkersJEI) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for tinkersjei: Requirements: [tconstruct] After:[tconstruct] Before:[]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file WorldEdit_CUI_FE3_1.12.2_3.0.5.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file WorldEdit_CUI_FE3_1.12.2_3.0.5.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (com.github.hexomod.worldeditcuife3.App11202) - loading
+[17:36:01] [Server thread/INFO] [FML]: Disabling mod worldeditcuife3 it is client side only.
+[17:36:01] [Server thread/DEBUG] [FML]: Skipping mod com.github.hexomod.worldeditcuife3.App11202, container opted to not load.
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file immersiveengineering-0.12-98.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file immersiveengineering-0.12-98.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (blusunrize.immersiveengineering.ImmersiveEngineering) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for immersiveengineering: Requirements: [forge@[14.23.5.2820,)] After:[forge@[14.23.5.2820,), jei@[4.8,), railcraft, tconstruct@[1.12-2.7.1,), theoneprobe@[1.4.4,)] Before:[]
+[17:36:01] [Server thread/DEBUG] [FML]: Examining file jade-0.1.0.jar for potential mods
+[17:36:01] [Server thread/TRACE] [FML]: Located mcmod.info file in file jade-0.1.0.jar
+[17:36:01] [Server thread/DEBUG] [FML]: Identified a mod of type Lnet/minecraftforge/fml/common/Mod; (snownee.jade.Jade) - loading
+[17:36:01] [Server thread/TRACE] [FML]: Parsed dependency info for jade: Requirements: [] After:[] Before:[]
+[17:36:01] [Server thread/INFO] [FML]: Forge Mod Loader has identified 62 mods to load
+[17:36:01] [Server thread/DEBUG] [FML]: Found API mcp.mobius.waila.api (owned by Waila providing WailaAPI) embedded in waila
+[17:36:01] [Server thread/DEBUG] [FML]: Found API blusunrize.immersiveengineering.api (owned by ImmersiveEngineering providing ImmersiveEngineering|API) embedded in immersiveengineering
+[17:36:01] [Server thread/DEBUG] [FML]: Found API forestry.api.multiblock (owned by ForestryAPI|core providing ForestryAPI|multiblock) embedded in forestry
+[17:36:01] [Server thread/DEBUG] [FML]: Found API forestry.api.farming (owned by ForestryAPI|core providing ForestryAPI|farming) embedded in forestry
+[17:36:01] [Server thread/DEBUG] [FML]: Found API com.buuz135.industrial.api (owned by industrialforegoing providing industrialforegoingapi) embedded in industrialforegoing
+[17:36:01] [Server thread/DEBUG] [FML]: Found API com.jaquadro.minecraft.storagedrawers.api (owned by StorageDrawers providing StorageDrawersAPI) embedded in storagedrawers
+[17:36:01] [Server thread/DEBUG] [FML]: Found API forestry.api.gui (owned by ForestryAPI|core providing ForestryAPI|gui) embedded in forestry
+[17:36:01] [Server thread/DEBUG] [FML]: Found API forestry.api.recipes (owned by ForestryAPI|core providing ForestryAPI|recipes) embedded in forestry
+[17:36:01] [Server thread/DEBUG] [FML]: Found API mezz.jei.api (owned by jei providing JustEnoughItemsAPI) embedded in jei
+[17:36:01] [Server thread/DEBUG] [FML]: Found API cofh.api (owned by cofhcore providing cofhapi) embedded in cofhcore
+[17:36:01] [Server thread/DEBUG] [FML]: Found API forestry.api.mail (owned by ForestryAPI|core providing ForestryAPI|mail) embedded in forestry
+[17:36:01] [Server thread/DEBUG] [FML]: Found API blusunrize.immersiveengineering.api.energy.immersiveflux (owned by ImmersiveEngineering providing ImmersiveEngineering|ImmersiveFluxAPI) embedded in immersiveengineering
+[17:36:01] [Server thread/DEBUG] [FML]: Found API forestry.api.storage (owned by ForestryAPI|core providing ForestryAPI|storage) embedded in forestry
+[17:36:01] [Server thread/DEBUG] [FML]: Found API forestry.api.apiculture (owned by ForestryAPI|core providing ForestryAPI|apiculture) embedded in forestry
+[17:36:01] [Server thread/DEBUG] [FML]: Found API appeng.api (owned by appliedenergistics2 providing appliedenergistics2|API) embedded in appliedenergistics2
+[17:36:01] [Server thread/DEBUG] [FML]: Found API journeymap.client.api.util (owned by journeymap providing journeymap|client-api-util) embedded in journeymap
+[17:36:01] [Server thread/DEBUG] [FML]: Found API forestry.api.modules (owned by ForestryAPI|core providing ForestryAPI|modules) embedded in forestry
+[17:36:01] [Server thread/DEBUG] [FML]: Found API com.jaquadro.minecraft.storagedrawers.api.storage (owned by StorageDrawersAPI providing StorageDrawersAPI|storage) embedded in storagedrawers
+[17:36:01] [Server thread/DEBUG] [FML]: Found API betterquesting.api (owned by betterquesting providing BetterQuesting|API) embedded in betterquesting
+[17:36:01] [Server thread/DEBUG] [FML]: Found API forestry.api.climate (owned by Forestry providing ForestryAPI|climate) embedded in forestry
+[17:36:01] [Server thread/DEBUG] [FML]: Found API com.jaquadro.minecraft.storagedrawers.api.event (owned by StorageDrawersAPI providing StorageDrawersAPI|event) embedded in storagedrawers
+[17:36:01] [Server thread/DEBUG] [FML]: Found API forestry.api.circuits (owned by ForestryAPI|core providing ForestryAPI|circuits) embedded in forestry
+[17:36:01] [Server thread/DEBUG] [FML]: Found API forestry.api.arboriculture (owned by ForestryAPI|core providing ForestryAPI|arboriculture) embedded in forestry
+[17:36:01] [Server thread/DEBUG] [FML]: Found API forestry.api.food (owned by ForestryAPI|core providing ForestryAPI|food) embedded in forestry
+[17:36:01] [Server thread/DEBUG] [FML]: Found API cofh.redstoneflux (owned by redstoneflux providing redstonefluxapi) embedded in redstoneflux
+[17:36:01] [Server thread/DEBUG] [FML]: Found API com.brandon3055.draconicevolution.api (owned by DraconicEvolution providing DraconicEvolution|API) embedded in draconicevolution
+[17:36:01] [Server thread/DEBUG] [FML]: Found API journeymap.client.api.display (owned by journeymap providing journeymap|client-api-display) embedded in journeymap
+[17:36:01] [Server thread/DEBUG] [FML]: Found API journeymap.client.api (owned by journeymap providing journeymap|client-api) embedded in journeymap
+[17:36:01] [Server thread/DEBUG] [FML]: Found API journeymap.client.api.event (owned by journeymap providing journeymap|client-api-event) embedded in journeymap
+[17:36:01] [Server thread/DEBUG] [FML]: Found API forestry.api.core (owned by Forestry providing ForestryAPI|core) embedded in forestry
+[17:36:01] [Server thread/DEBUG] [FML]: Found API com.jaquadro.minecraft.storagedrawers.api.render (owned by StorageDrawersAPI providing StorageDrawersAPI|render) embedded in storagedrawers
+[17:36:01] [Server thread/DEBUG] [FML]: Found API baubles.api (owned by Baubles providing Baubles|API) embedded in baubles
+[17:36:01] [Server thread/DEBUG] [FML]: Found API com.jaquadro.minecraft.storagedrawers.api.registry (owned by StorageDrawersAPI providing StorageDrawersAPI|registry) embedded in storagedrawers
+[17:36:01] [Server thread/DEBUG] [FML]: Found API forestry.api.fuels (owned by ForestryAPI|core providing ForestryAPI|fuels) embedded in forestry
+[17:36:01] [Server thread/DEBUG] [FML]: Found API forestry.api.apiculture.hives (owned by ForestryAPI|apiculture providing ForestryAPI|hives) embedded in forestry
+[17:36:01] [Server thread/DEBUG] [FML]: Found API forestry.api.book (owned by ForestryAPI|core providing ForestryAPI|book) embedded in forestry
+[17:36:01] [Server thread/DEBUG] [FML]: Found API net.bdew.gendustry.api (owned by gendustry providing gendustryAPI) embedded in gendustry
+[17:36:01] [Server thread/DEBUG] [FML]: Found API betterquesting.api2 (owned by betterquesting providing BetterQuesting|API2) embedded in betterquesting
+[17:36:01] [Server thread/DEBUG] [FML]: Found API forestry.api.lepidopterology (owned by ForestryAPI|core providing ForestryAPI|lepidopterology) embedded in forestry
+[17:36:01] [Server thread/DEBUG] [FML]: Found API forestry.api.world (owned by ForestryAPI|core providing ForestryAPI|world) embedded in forestry
+[17:36:01] [Server thread/DEBUG] [FML]: Found API journeymap.client.api.model (owned by journeymap providing journeymap|client-api-model) embedded in journeymap
+[17:36:01] [Server thread/DEBUG] [FML]: Found API com.jaquadro.minecraft.storagedrawers.api.storage.attribute (owned by StorageDrawersAPI providing StorageDrawersAPI|storage-attribute) embedded in storagedrawers
+[17:36:01] [Server thread/DEBUG] [FML]: Found API forestry.api.genetics (owned by ForestryAPI|core providing ForestryAPI|genetics) embedded in forestry
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent StorageDrawers from APIContainer{StorageDrawersAPI|registry:2.1.0}
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API StorageDrawersAPI|registry: owner: StorageDrawersAPI, dependents: [storagedrawers]
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API ImmersiveEngineering|API: owner: ImmersiveEngineering, dependents: [immersiveengineering]
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent StorageDrawers from APIContainer{StorageDrawersAPI|storage:2.1.0}
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API StorageDrawersAPI|storage: owner: StorageDrawersAPI, dependents: [storagedrawers]
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent Forestry from APIContainer{ForestryAPI|world:2.1.0}
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API ForestryAPI|world: owner: ForestryAPI|core, dependents: [forestry]
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent ForestryAPI|core from APIContainer{ForestryAPI|hives:4.1.0}
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent Forestry from APIContainer{ForestryAPI|hives:4.1.0}
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API ForestryAPI|hives: owner: ForestryAPI|apiculture, dependents: [forestry]
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API redstonefluxapi: owner: redstoneflux, dependents: []
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent Forestry from APIContainer{ForestryAPI|storage:5.0.0}
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API ForestryAPI|storage: owner: ForestryAPI|core, dependents: [forestry]
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API StorageDrawersAPI: owner: StorageDrawers, dependents: [storagedrawers]
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent Forestry from APIContainer{ForestryAPI|book:5.8.1}
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API ForestryAPI|book: owner: ForestryAPI|core, dependents: [forestry]
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API WailaAPI: owner: Waila, dependents: [waila]
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API ForestryAPI|climate: owner: Forestry, dependents: [forestry]
+[17:36:01] [Server thread/INFO] [FML]: Found mod(s) [industrialupgrade] containing declared API package forestry.api.core (owned by Forestry) without associated API reference
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API ForestryAPI|core: owner: Forestry, dependents: [forestry, industrialupgrade]
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent Forestry from APIContainer{ForestryAPI|gui:5.8.0}
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API ForestryAPI|gui: owner: ForestryAPI|core, dependents: [forestry]
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent Forestry from APIContainer{ForestryAPI|food:1.1.0}
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API ForestryAPI|food: owner: ForestryAPI|core, dependents: [forestry]
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent Forestry from APIContainer{ForestryAPI|mail:3.1.0}
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API ForestryAPI|mail: owner: ForestryAPI|core, dependents: [forestry]
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent Forestry from APIContainer{ForestryAPI|multiblock:3.0.0}
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API ForestryAPI|multiblock: owner: ForestryAPI|core, dependents: [forestry]
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent Forestry from APIContainer{ForestryAPI|genetics:5.7.0}
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API ForestryAPI|genetics: owner: ForestryAPI|core, dependents: [forestry]
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API appliedenergistics2|API: owner: appliedenergistics2, dependents: []
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent Forestry from APIContainer{ForestryAPI|fuels:3.0.0}
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API ForestryAPI|fuels: owner: ForestryAPI|core, dependents: [forestry]
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API gendustryAPI: owner: gendustry, dependents: []
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent Forestry from APIContainer{ForestryAPI|farming:5.8.0}
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API ForestryAPI|farming: owner: ForestryAPI|core, dependents: [forestry]
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent Forestry from APIContainer{ForestryAPI|recipes:5.4.0}
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API ForestryAPI|recipes: owner: ForestryAPI|core, dependents: [forestry]
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent Forestry from APIContainer{ForestryAPI|apiculture:5.0.0}
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API ForestryAPI|apiculture: owner: ForestryAPI|core, dependents: [forestry]
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent StorageDrawers from APIContainer{StorageDrawersAPI|event:2.1.0}
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API StorageDrawersAPI|event: owner: StorageDrawersAPI, dependents: [storagedrawers]
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API Baubles|API: owner: Baubles, dependents: [baubles]
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API JustEnoughItemsAPI: owner: jei, dependents: []
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API journeymap|client-api-display: owner: journeymap, dependents: []
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API cofhapi: owner: cofhcore, dependents: []
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API BetterQuesting|API: owner: betterquesting, dependents: []
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent Forestry from APIContainer{ForestryAPI|modules:5.7.0}
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API ForestryAPI|modules: owner: ForestryAPI|core, dependents: [forestry]
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent Forestry from APIContainer{ForestryAPI|circuits:3.1.0}
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API ForestryAPI|circuits: owner: ForestryAPI|core, dependents: [forestry]
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent Forestry from APIContainer{ForestryAPI|arboriculture:4.3.0}
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API ForestryAPI|arboriculture: owner: ForestryAPI|core, dependents: [forestry]
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API journeymap|client-api-model: owner: journeymap, dependents: []
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API journeymap|client-api: owner: journeymap, dependents: []
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API ImmersiveEngineering|ImmersiveFluxAPI: owner: ImmersiveEngineering, dependents: [immersiveengineering]
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API journeymap|client-api-event: owner: journeymap, dependents: []
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent StorageDrawers from APIContainer{StorageDrawersAPI|render:2.1.0}
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API StorageDrawersAPI|render: owner: StorageDrawersAPI, dependents: [storagedrawers]
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent StorageDrawers from APIContainer{StorageDrawersAPI|storage-attribute:2.1.0}
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API StorageDrawersAPI|storage-attribute: owner: StorageDrawersAPI, dependents: [storagedrawers]
+[17:36:01] [Server thread/TRACE] [FML]: Removing upstream parent Forestry from APIContainer{ForestryAPI|lepidopterology:1.4.0}
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API ForestryAPI|lepidopterology: owner: ForestryAPI|core, dependents: [forestry]
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API journeymap|client-api-util: owner: journeymap, dependents: []
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API DraconicEvolution|API: owner: DraconicEvolution, dependents: [draconicevolution]
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API BetterQuesting|API2: owner: betterquesting, dependents: []
+[17:36:01] [Server thread/DEBUG] [FML]: Creating API container dummy for API industrialforegoingapi: owner: industrialforegoing, dependents: []
+[17:36:01] [Server thread/TRACE] [FML]: Received a system property request {0}
+[17:36:01] [Server thread/TRACE] [FML]: System property request managing the state of 0 mods
+[17:36:01] [Server thread/DEBUG] [FML]: After merging, found state information for 0 mods
+[17:36:02] [Server thread/DEBUG] [FML]: Missing English translation for FML: assets/fml/lang/.lang
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod extracells
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod ae2stuff
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod appliedenergistics2
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod avaritiarecipemaker
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod baubles
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod bdlib
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod betterquesting
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod brandonscore
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod careerbees
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod chameleon
+[17:36:02] [Server thread/DEBUG] [FML]: Missing English translation for chameleon: assets/chameleon/lang/.lang
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod clumps
+[17:36:02] [Server thread/DEBUG] [FML]: Missing English translation for clumps: assets/clumps/lang/.lang
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod codechickenlib
+[17:36:02] [Server thread/DEBUG] [FML]: Missing English translation for codechickenlib: assets/codechickenlib/lang/.lang
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod cofhcore
+[17:36:02] [Server thread/DEBUG] [FML]: Missing English translation for cofhcore: assets/cofhcore/lang/.lang
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod cofhworld
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod crafttweaker
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod crafttweakerjei
+[17:36:02] [Server thread/DEBUG] [FML]: Missing English translation for crafttweakerjei: assets/crafttweakerjei/lang/.lang
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod dailyrewards
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod denseneutroncollectors
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod draconicadditions
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod draconicevolution
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod energyconverters
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod extrautils2
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod fastfurnace
+[17:36:02] [Server thread/DEBUG] [FML]: Missing English translation for fastfurnace: assets/fastfurnace/lang/.lang
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod foamfix
+[17:36:02] [Server thread/DEBUG] [FML]: Missing English translation for foamfix: assets/foamfix/lang/.lang
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod forestry
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod forgelin_continuous
+[17:36:02] [Server thread/DEBUG] [FML]: Missing English translation for forgelin_continuous: assets/forgelin_continuous/lang/.lang
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod forgelin
+[17:36:02] [Server thread/DEBUG] [FML]: Missing English translation for forgelin: assets/forgelin/lang/.lang
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod gendustry
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod waila
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod industrialforegoing
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod industrialupgrade
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod ironchest
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod jei
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod jeibees
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod journeymap
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod jee
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod mantle
+[17:36:02] [Server thread/DEBUG] [FML]: Missing English translation for mantle: assets/mantle/lang/.lang
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod moartinkers
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod morebees
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod packagedauto
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod packagedavaritia
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod placebo
+[17:36:02] [Server thread/DEBUG] [FML]: Missing English translation for placebo: assets/placebo/lang/.lang
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod projectintelligence
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod redstoneflux
+[17:36:02] [Server thread/DEBUG] [FML]: Missing English translation for redstoneflux: assets/redstoneflux/lang/.lang
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod solarflux
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod bq_standard
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod storagedrawers
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod taiga
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod tconstruct
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod teslacorelib
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod teslacorelib_registries
+[17:36:02] [Server thread/DEBUG] [FML]: Missing English translation for teslacorelib_registries: assets/teslacorelib_registries/lang/.lang
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod thermalexpansion
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod thermalfoundation
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod tinkersjei
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod immersiveengineering
+[17:36:02] [Server thread/DEBUG] [FML]: Enabling mod jade
+[17:36:02] [Server thread/TRACE] [FML]: Verifying mod requirements are satisfied
+[17:36:02] [Server thread/FATAL] [FML]: net.minecraftforge.fml.common.MissingModsException: Mod packagedavaritia (PackagedAvaritia) requires [avaritia]
+[17:36:02] [Server thread/DEBUG] [FML]: Mod sorting data
+[17:36:02] [Server thread/DEBUG] [FML]: 	extracells(Extra Cells 2:2.6.5): 1.12.2-.jar (after:waila;required-after:appliedenergistics2)
+[17:36:02] [Server thread/DEBUG] [FML]: 	ae2stuff(AE2 Stuff:0.7.0.4): ae2stuff-0.7.0.4-mc1.12.2.jar (required-after:appliedenergistics2;required-after:bdlib@[1.14.3.9,))
+[17:36:02] [Server thread/DEBUG] [FML]: 	appliedenergistics2(Applied Energistics 2:rv6-stable-7): appliedenergistics2-rv6-stable-7.jar (required-after:forge@[14.23.5.2768,15.0.0.0);after:ctm@[MC1.12.2-0.3.1.16,);)
+[17:36:02] [Server thread/DEBUG] [FML]: 	avaritiarecipemaker(Avaritia Recipe Maker:1.0.0): avaritiarecipemaker-1.0.0.jar ()
+[17:36:02] [Server thread/DEBUG] [FML]: 	baubles(Baubles:1.5.2): baubles-1.12-1.5.2.jar (required-after:forge@[14.21.0.2348,);)
+[17:36:02] [Server thread/DEBUG] [FML]: 	bdlib(BD Lib:1.14.4.1): bdlib-1.14.4.1-mc1.12.2.jar ()
+[17:36:02] [Server thread/DEBUG] [FML]: 	betterquesting(Better Questing:3.5.329): betterquesting-3.5.329 (1).jar ()
+[17:36:02] [Server thread/DEBUG] [FML]: 	brandonscore(Brandon's Core:2.4.20): brandonscore-1.12.2-2.4.20.162-universal.jar (required-after:codechickenlib@[3.2.0,);required-after:redstoneflux;)
+[17:36:02] [Server thread/DEBUG] [FML]: 	careerbees(careerbees:1.0): careerbees-0.4.0.jar (required-after:forestry)
+[17:36:02] [Server thread/DEBUG] [FML]: 	chameleon(Chameleon:1.12-4.1.3): chameleon-1.12-4.1.3.jar ()
+[17:36:02] [Server thread/DEBUG] [FML]: 	clumps(Clumps:3.1.2): clumps-3.1.2.jar ()
+[17:36:02] [Server thread/DEBUG] [FML]: 	codechickenlib(CodeChicken Lib:3.2.3.358): codechickenlib-1.12.2-3.2.3.358-universal.jar (required-after:forge@[14.23.4.2718,))
+[17:36:02] [Server thread/DEBUG] [FML]: 	cofhcore(CoFH Core:4.6.6): cofhcore-1.12.2-4.6.6.1-universal.jar (required-after:forge@[14.23.4.2705,15.0.0.0);required-after:redstoneflux@[2.1.0,2.2.0);)
+[17:36:02] [Server thread/DEBUG] [FML]: 	cofhworld(CoFH World:1.4.0): CoFHWorld-1.12.2-1.4.0.1-universal.jar (required-after:forge@[14.23.3.2655,15.0.0.0);)
+[17:36:02] [Server thread/DEBUG] [FML]: 	crafttweaker(CraftTweaker2:4.1.20): crafttweaker2-1.12-4.1.20.700.jar (before:jei)
+[17:36:02] [Server thread/DEBUG] [FML]: 	crafttweakerjei(CraftTweaker JEI Support:2.0.3): crafttweaker2-1.12-4.1.20.700.jar (after:jei@[4.12.0,);)
+[17:36:02] [Server thread/DEBUG] [FML]: 	dailyrewards(Daily Rewards:1.0.1): dailyrewards-1.0.1.jar ()
+[17:36:02] [Server thread/DEBUG] [FML]: 	denseneutroncollectors(Dense Neutron Collectors:@VERSION@): denseneutroncollectors-1.12.2.jar (after:avaritia)
+[17:36:02] [Server thread/DEBUG] [FML]: 	draconicadditions(Draconic Additions:1.17.0): draconic-additions-1.12.2-1.17.0.45-universal.jar (required-after:draconicevolution;required-after:baubles)
+[17:36:02] [Server thread/DEBUG] [FML]: 	draconicevolution(Draconic Evolution:2.3.28): draconic-evolution-1.12.2-2.3.28.354-universal.jar (before:thermalexpansion;after:thermalfoundation;required-after:brandonscore@[2.4.19,);)
+[17:36:02] [Server thread/DEBUG] [FML]: 	energyconverters(Energy Converters:1.3.7.30): energyconverters_1.12.2_1.3.7.30.jar ()
+[17:36:02] [Server thread/DEBUG] [FML]: 	extrautils2(Extra Utilities 2:1.0): extrautils2-1.12.2-1.9.9.jar (after:tconstruct)
+[17:36:02] [Server thread/DEBUG] [FML]: 	fastfurnace(FastFurnace:1.3.1): fastfurnace-1.12.2-1.3.1.jar ()
+[17:36:02] [Server thread/DEBUG] [FML]: 	foamfix(FoamFix:@VERSION@): foamfix-0.10.10.jar (required:forge@[14.23.3.2673,);)
+[17:36:02] [Server thread/DEBUG] [FML]: 	forestry(Forestry:5.8.2.422): forestry_1.12.2-5.8.2.422.jar (required-after:forge@[14.23.5.2847,);after:jei@[4.12.0.0,);after:ic2;after:natura;after:toughasnails;after:techreborn;after:buildcraftenergy;before:binniecore@[2.5.1.184,))
+[17:36:02] [Server thread/DEBUG] [FML]: 	forgelin_continuous(Forgelin-Continuous:1.9.24.0): forgelin-continuous-1.9.24.0.jar ()
+[17:36:02] [Server thread/DEBUG] [FML]: 	forgelin(Shadowfacts' Forgelin (Dummy):1.8.4): forgelin-continuous-1.9.24.0.jar ()
+[17:36:02] [Server thread/DEBUG] [FML]: 	gendustry(GenDustry:1.6.5.8): gendustry-1.6.5.8-mc1.12.2.jar (required-after:forestry;after:ic2;after:redstoneflux;after:tesla;required-after:bdlib@[1.14.3.9,))
+[17:36:02] [Server thread/DEBUG] [FML]: 	waila(Waila:1.8.26): hwyla-1.8.26-b41_1.12.2.jar ()
+[17:36:02] [Server thread/DEBUG] [FML]: 	industrialforegoing(Industrial Foregoing:1.12.2-1.12.2): industrialforegoing-1.12.2-1.11.5-215.jar (required-after:forge@[14.23.1.2594,);required-after:teslacorelib@[1.0.15,);)
+[17:36:02] [Server thread/DEBUG] [FML]: 	industrialupgrade(Industrial Upgrade:3.3.0.47): IndustrialUpgrade-1.12.2-3.3.0.47.jar (after:placebo;after:thuttech;after:thutcore;before:nuclearcraft;before:exnihilocreatio;after:cofhcore;before:crafttweaker)
+[17:36:02] [Server thread/DEBUG] [FML]: 	ironchest(Iron Chest:1.12.2-7.0.67.844): ironchest_1.12.2_7.0.72.847.jar (required-after:forge@[14.21.0.2359,))
+[17:36:02] [Server thread/DEBUG] [FML]: 	jei(Just Enough Items:4.16.1.1012): jei_1.12.2-4.16.1.1012.jar (required-after:forge@[14.23.5.2816,);)
+[17:36:02] [Server thread/DEBUG] [FML]: 	jeibees(JEI Bees:0.9.0.5): jeibees-0.9.0.5-mc1.12.2.jar (required-after:forestry;required-after:jei)
+[17:36:02] [Server thread/DEBUG] [FML]: 	journeymap(JourneyMap:1.12.2-5.7.1p2): journeymap-1.12.2-5.7.1p2.jar ()
+[17:36:02] [Server thread/DEBUG] [FML]: 	jee(Just Enough Energistics:1.0.8): justenoughenergistics-1.12.2-1.0.8.jar (required-after:appliedenergistics2@[rv6-stable-6,);required-after:jei@[4.14.3.242,))
+[17:36:02] [Server thread/DEBUG] [FML]: 	mantle(Mantle:1.12-1.3.3.55): mantle-1.12-1.3.3.55.jar (required-after:forge@[14.21.1.2387,))
+[17:36:02] [Server thread/DEBUG] [FML]: 	moartinkers(Moar Tinkers:0.6.0): moartinkers-0.6.0.jar (required-after:tconstruct;after:appliedenergistics2;after:bigreactors;after:refinedstorage;after:draconicevolution;after:extrautils2;after:projecte;after:environmentaltech)
+[17:36:02] [Server thread/DEBUG] [FML]: 	morebees(More Bees:1.12.2-2.0.1): morebees-1.12.2-2.0.1.jar (required-after:forge@[14.23.4,);required-after:forgelin@[1.7,);required-after:forestry@[5.8,);)
+[17:36:02] [Server thread/DEBUG] [FML]: 	packagedauto(PackagedAuto:1.12.2-1.0.2.6): packagedauto-mod-1_12_2.jar ()
+[17:36:02] [Server thread/DEBUG] [FML]: 	packagedavaritia(PackagedAvaritia:1.12.2-1.0.1.3): packagedavaritia-mod-1_12_2.jar (required-after:packagedauto@[1.12.2-1.0.1.3,1.12.2-2.0.0.0);required-after:avaritia;)
+[17:36:02] [Server thread/DEBUG] [FML]: 	placebo(Placebo:1.6.0): placebo-1.12.2-1.6.1.jar ()
+[17:36:02] [Server thread/DEBUG] [FML]: 	projectintelligence(Project Intelligence:1.0.9): projectintelligence-1.12.2-1.0.9.28-universal.jar (required-after:brandonscore@[2.4.17,);before:nei;)
+[17:36:02] [Server thread/DEBUG] [FML]: 	redstoneflux(Redstone Flux:2.1.1): redstoneflux-1.12-2.1.1.1-universal.jar ()
+[17:36:02] [Server thread/DEBUG] [FML]: 	solarflux(Solar Flux Reborn:12.4.11): SolarFluxReborn-1.12.2-12.4.11.jar (after:thaumcraft@[6.1.BETA26,);after:avaritia@[3.3.0,);after:draconicevolution@[2.3.18,))
+[17:36:02] [Server thread/DEBUG] [FML]: 	bq_standard(Standard Expansion:3.4.173): standardexpansion-3.4.173 (1).jar ()
+[17:36:02] [Server thread/DEBUG] [FML]: 	storagedrawers(Storage Drawers:5.2.2): StorageDrawers-1.12.2-5.4.2.jar ()
+[17:36:02] [Server thread/DEBUG] [FML]: 	taiga(Tinkers Alloying Addon:1.12.2-1.3.3): taiga-1.12.2-1.3.4.jar (required-after:tconstruct@[1.10.2-2.5.0,);required-after:mantle@[1.10.2-1.0.0,))
+[17:36:02] [Server thread/DEBUG] [FML]: 	tconstruct(Tinkers' Construct:1.12.2-2.13.0.183): tconstruct-1.12.2-2.13.0.183.jar (required-after:forge@[14.23.1.2577,);required-after:mantle@[1.12-1.3.3.49,);after:jei@[4.8,);before:taiga@(1.3.0,);after:chisel;after:quark@[r1.6-177,))
+[17:36:02] [Server thread/DEBUG] [FML]: 	teslacorelib(Tesla Core Lib:1.0.15): tesla-core-lib-1.12.2-1.0.15.jar (required-after:forgelin@[1.6.0,);required-after:forge@[14.23.3.2655,);after:tesla;after:redstoneflux;after:buildcraftlib;after:mekanism)
+[17:36:02] [Server thread/DEBUG] [FML]: 	teslacorelib_registries(Tesla Core Lib Registries:1.0.15): tesla-core-lib-1.12.2-1.0.15.jar (required-after:forgelin@[1.6.0,);required-after:forge@[14.23.3.2655,);after:*;)
+[17:36:02] [Server thread/DEBUG] [FML]: 	thermalexpansion(Thermal Expansion:5.5.7): ThermalExpansion-1.12.2-5.5.7.1-universal.jar (required-after:cofhcore@[4.6.0,4.7.0);required-after:thermalfoundation@[2.6.0,2.7.0);required-after:codechickenlib@[3.1.7,);before:enderio)
+[17:36:02] [Server thread/DEBUG] [FML]: 	thermalfoundation(Thermal Foundation:2.6.7): thermalfoundation-1.12.2-2.6.7.1-universal.jar (required-after:cofhcore@[4.6.0,4.7.0);required-after:cofhworld@[1.2.0,2.0.0);before:enderio;before:immersiveengineering)
+[17:36:02] [Server thread/DEBUG] [FML]: 	tinkersjei(Tinker's JEI:1.2): tinkersjei-1.2.jar (required-after:tconstruct)
+[17:36:02] [Server thread/DEBUG] [FML]: 	immersiveengineering(Immersive Engineering:0.12-98): immersiveengineering-0.12-98.jar (required-after:forge@[14.23.5.2820,);after:jei@[4.8,);after:railcraft;after:tconstruct@[1.12-2.7.1,);after:theoneprobe@[1.4.4,))
+[17:36:02] [Server thread/DEBUG] [FML]: 	jade(Jade:0.1.0): jade-0.1.0.jar ()
+[17:36:02] [Server thread/ERROR] [net.minecraft.server.MinecraftServer]: Encountered an unexpected exception
+[17:36:02] [Server thread/ERROR] [net.minecraft.server.MinecraftServer]: This crash report has been saved to: /Users/admin/Desktop/Minecraft_serv/./crash-reports/crash-2026-06-04_17.36.02-server.txt
+[17:36:02] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Stopping server
+[17:36:02] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Saving worlds
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod minecraft
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod minecraft
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Minecraft took 0,002s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod mcp
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod mcp
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Minecraft Coder Pack took 0,001s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod mohist
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod mohist
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Mohist took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod FML
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod FML
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Forge Mod Loader took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod forge
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod forge
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Minecraft Forge took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod foamfixcore
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod foamfixcore
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - FoamFixCore took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod extracells
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod extracells
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Extra Cells 2 took 0,001s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod ae2stuff
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod ae2stuff
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - AE2 Stuff took 0,001s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod appliedenergistics2
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod appliedenergistics2
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Applied Energistics 2 took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod avaritiarecipemaker
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod avaritiarecipemaker
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Avaritia Recipe Maker took 0,001s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod baubles
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod baubles
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Baubles took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod bdlib
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod bdlib
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - BD Lib took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod betterquesting
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod betterquesting
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Better Questing took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod brandonscore
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod brandonscore
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Brandon's Core took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod careerbees
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod careerbees
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - careerbees took 0,001s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod chameleon
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod chameleon
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Chameleon took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod clumps
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod clumps
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Clumps took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod codechickenlib
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod codechickenlib
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - CodeChicken Lib took 0,001s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod cofhcore
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod cofhcore
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - CoFH Core took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod cofhworld
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod cofhworld
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - CoFH World took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod crafttweaker
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod crafttweaker
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - CraftTweaker2 took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod crafttweakerjei
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod crafttweakerjei
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - CraftTweaker JEI Support took 0,002s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod dailyrewards
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod dailyrewards
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Daily Rewards took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod denseneutroncollectors
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod denseneutroncollectors
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Dense Neutron Collectors took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod draconicadditions
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod draconicadditions
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Draconic Additions took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod draconicevolution
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod draconicevolution
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Draconic Evolution took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod energyconverters
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod energyconverters
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Energy Converters took 0,001s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod extrautils2
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod extrautils2
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Extra Utilities 2 took 0,003s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod fastfurnace
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod fastfurnace
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - FastFurnace took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod foamfix
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod foamfix
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - FoamFix took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod forestry
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod forestry
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Forestry took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod forgelin_continuous
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod forgelin_continuous
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Forgelin-Continuous took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod forgelin
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod forgelin
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Shadowfacts' Forgelin (Dummy) took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod gendustry
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod gendustry
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - GenDustry took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod waila
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod waila
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Waila took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod industrialforegoing
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod industrialforegoing
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Industrial Foregoing took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod industrialupgrade
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod industrialupgrade
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Industrial Upgrade took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod ironchest
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod ironchest
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Iron Chest took 0,001s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod jei
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod jei
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Just Enough Items took 0,001s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod jeibees
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod jeibees
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - JEI Bees took 0,001s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod journeymap
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod journeymap
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - JourneyMap took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod jee
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod jee
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Just Enough Energistics took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod mantle
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod mantle
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Mantle took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod moartinkers
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod moartinkers
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Moar Tinkers took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod morebees
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod morebees
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - More Bees took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod packagedauto
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod packagedauto
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - PackagedAuto took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod packagedavaritia
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod packagedavaritia
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - PackagedAvaritia took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod placebo
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod placebo
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Placebo took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod projectintelligence
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod projectintelligence
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Project Intelligence took 0,001s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod redstoneflux
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod redstoneflux
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Redstone Flux took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod solarflux
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod solarflux
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Solar Flux Reborn took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod bq_standard
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod bq_standard
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Standard Expansion took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod storagedrawers
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod storagedrawers
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Storage Drawers took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod taiga
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod taiga
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Tinkers Alloying Addon took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod tconstruct
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod tconstruct
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Tinkers' Construct took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod teslacorelib
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod teslacorelib
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Tesla Core Lib took 0,001s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod teslacorelib_registries
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod teslacorelib_registries
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Tesla Core Lib Registries took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod thermalexpansion
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod thermalexpansion
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Thermal Expansion took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod thermalfoundation
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod thermalfoundation
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Thermal Foundation took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod tinkersjei
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod tinkersjei
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Tinker's JEI took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod immersiveengineering
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod immersiveengineering
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Immersive Engineering took 0,000s
+[17:36:02] [Server thread/TRACE] [FML]: Sending event FMLServerStoppedEvent to mod jade
+[17:36:02] [Server thread/TRACE] [FML]: Sent event FMLServerStoppedEvent to mod jade
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Step: ServerStopped - Jade took 0,001s
+[17:36:02] [Server thread/DEBUG] [FML]: Bar Finished: ServerStopped took 0,028s
+[17:36:02] [Server thread/INFO] [FML]: The state engine was in incorrect state CONSTRUCTING and forced into state SERVER_STOPPED. Errors may have been discarded.

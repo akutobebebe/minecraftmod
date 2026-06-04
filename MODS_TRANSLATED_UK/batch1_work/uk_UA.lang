@@ -1,0 +1,19 @@
+#uk_UA
+worldeditcuife3.gui.options.title=§fWorldEdit §2CUI§																															                      §f 3 Edition
+worldeditcuife3.gui.options.description=Клієнтський інтерфейс для WorldEdit
+worldeditcuife3.gui.options.general=§nЗагальні :
+worldeditcuife3.gui.options.general.wecui.enable=WorldEdit §2CUI§f 3
+worldeditcuife3.gui.options.general.wecui.enable.tooltip=Увімкнути або вимкнути WorldEdit §2CUI§f 3
+worldeditcuife3.gui.options.general.cui.enable=Рендерер WorldEdit
+worldeditcuife3.gui.options.general.cui.enable.tooltip=Увімкнути або вимкнути рендерер WorldEdit
+worldeditcuife3.gui.options.general.distance.enable=Дистанційний рендерер
+worldeditcuife3.gui.options.general.distance.enable.tooltip=Увімкнути або вимкнути дистанційний рендерер
+worldeditcuife3.gui.options.general.chunk.enable=Рендерер чанків
+worldeditcuife3.gui.options.general.chunk.enable.tooltip=Увімкнути або вимкнути рендерер чанків
+worldeditcuife3.gui.options.cui=§nВиділення WorldEdit
+worldeditcuife3.gui.options.cui.enable=Активувати або деактивувати
+worldeditcuife3.gui.options.cui.enable.tooltip=Активувати або деактивувати виділення
+worldeditcuife3.gui.options.cui.cuboid=§nВиділення кубоїдом
+worldeditcuife3.gui.options.cui.cuboid.first=Перша точка
+worldeditcuife3.gui.options.cui.cuboid.second=Друга точка
+worldeditcuife3.gui.options.cui.cuboid.grid=Сітка

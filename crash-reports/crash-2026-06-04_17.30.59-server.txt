@@ -1,0 +1,120 @@
+---- Mohist Crash Report ----
+
+WARNING: coremods are present:
+  IELoadingPlugin (ImmersiveEngineering-core-0.12-98.jar)
+  Forgelin-Continuous (forgelin-continuous-1.9.24.0.jar)
+  Do not report to Forge! (If you haven't disabled the FoamFix coremod, try disabling it in the config! Note that this bit of text will still appear.) (foamfix-0.10.10.jar)
+Contact their authors BEFORE contacting forge
+
+
+
+Time: 04.06.26 17:30
+Description: Exception in server tick loop
+
+Missing Mods:
+	unknown : need any: have missing
+
+net.minecraftforge.fml.common.MissingModsException: Mod packagedavaritia (PackagedAvaritia) requires [avaritia]
+	at net.minecraftforge.fml.common.Loader.sortModList(Loader.java:277)
+	at net.minecraftforge.fml.common.Loader.loadMods(Loader.java:587)
+	at net.minecraftforge.fml.server.FMLServerHandler.beginServerLoading(FMLServerHandler.java:101)
+	at net.minecraftforge.fml.common.FMLCommonHandler.onServerStart(FMLCommonHandler.java:331)
+	at net.minecraft.server.dedicated.DedicatedServer.func_71197_b(DedicatedServer.java:167)
+	at net.minecraft.server.MinecraftServer.run(MinecraftServer.java:590)
+	at java.lang.Thread.run(Thread.java:748)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- System Details --
+Details:
+	Mohist version: 1.12.2-2d59d5a
+	Operating System: Mac OS X (x86_64) version 26.5
+	Java Version: 1.8.0_252, AdoptOpenJDK
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), AdoptOpenJDK
+	Memory: 3198081000 bytes (3049 MB) / 4116185088 bytes (3925 MB) up to 4116185088 bytes (3925 MB)
+	JVM Flags: 2 total; -Xmx4G -Xms4G
+	IntCache: cache: 0, tcache: 0, allocated: 0, tallocated: 0
+	CraftBukkit Information: 
+   Running: 
+   Failed to handle CraftCrashReport: craftbukkit not runs
+
+	FML: MCP 9.42 Powered by Forge 14.23.5.2860 62 mods loaded, 62 mods active
+	States: 'U' = Unloaded 'L' = Loaded 'C' = Constructed 'H' = Pre-initialized 'I' = Initialized 'J' = Post-initialized 'A' = Available 'D' = Disabled 'E' = Errored
+
+	| State | ID                      | Version           | Source                                             | Signature |
+	|:----- |:----------------------- |:----------------- |:-------------------------------------------------- |:--------- |
+	| L     | minecraft               | 1.12.2            | minecraft.jar                                      | None      |
+	| L     | mcp                     | 9.42              | minecraft.jar                                      | None      |
+	| L     | mohist                  | 1.12.2-2d59d5a    | mohist.jar                                         | None      |
+	| L     | FML                     | 8.0.99.99         | mohist-1.12.2-2d59d5a4-server.jar                  | None      |
+	| L     | forge                   | 14.23.5.2860      | mohist-1.12.2-2d59d5a4-server.jar                  | None      |
+	| L     | foamfixcore             | 7.7.4             | minecraft.jar                                      | None      |
+	| L     | extracells              | 2.6.5             | 1.12.2-.jar                                        | None      |
+	| L     | ae2stuff                | 0.7.0.4           | ae2stuff-0.7.0.4-mc1.12.2.jar                      | None      |
+	| L     | appliedenergistics2     | rv6-stable-7      | appliedenergistics2-rv6-stable-7.jar               | None      |
+	| L     | avaritiarecipemaker     | 1.0.0             | avaritiarecipemaker-1.0.0.jar                      | None      |
+	| L     | baubles                 | 1.5.2             | baubles-1.12-1.5.2.jar                             | None      |
+	| L     | bdlib                   | 1.14.4.1          | bdlib-1.14.4.1-mc1.12.2.jar                        | None      |
+	| L     | betterquesting          | 3.5.329           | betterquesting-3.5.329 (1).jar                     | None      |
+	| L     | brandonscore            | 2.4.20            | brandonscore-1.12.2-2.4.20.162-universal.jar       | None      |
+	| L     | careerbees              | 1.0               | careerbees-0.4.0.jar                               | None      |
+	| L     | chameleon               | 1.12-4.1.3        | chameleon-1.12-4.1.3.jar                           | None      |
+	| L     | clumps                  | 3.1.2             | clumps-3.1.2.jar                                   | None      |
+	| L     | codechickenlib          | 3.2.3.358         | codechickenlib-1.12.2-3.2.3.358-universal.jar      | None      |
+	| L     | cofhcore                | 4.6.6             | cofhcore-1.12.2-4.6.6.1-universal.jar              | None      |
+	| L     | cofhworld               | 1.4.0             | CoFHWorld-1.12.2-1.4.0.1-universal.jar             | None      |
+	| L     | crafttweaker            | 4.1.20            | crafttweaker2-1.12-4.1.20.700.jar                  | None      |
+	| L     | crafttweakerjei         | 2.0.3             | crafttweaker2-1.12-4.1.20.700.jar                  | None      |
+	| L     | dailyrewards            | 1.0.1             | dailyrewards-1.0.1.jar                             | None      |
+	| L     | denseneutroncollectors  | @VERSION@         | denseneutroncollectors-1.12.2.jar                  | None      |
+	| L     | draconicadditions       | 1.17.0            | draconic-additions-1.12.2-1.17.0.45-universal.jar  | None      |
+	| L     | draconicevolution       | 2.3.28            | draconic-evolution-1.12.2-2.3.28.354-universal.jar | None      |
+	| L     | energyconverters        | 1.3.7.30          | energyconverters_1.12.2_1.3.7.30.jar               | None      |
+	| L     | extrautils2             | 1.0               | extrautils2-1.12.2-1.9.9.jar                       | None      |
+	| L     | fastfurnace             | 1.3.1             | fastfurnace-1.12.2-1.3.1.jar                       | None      |
+	| L     | foamfix                 | @VERSION@         | foamfix-0.10.10.jar                                | None      |
+	| L     | forestry                | 5.8.2.422         | forestry_1.12.2-5.8.2.422.jar                      | None      |
+	| L     | forgelin_continuous     | 1.9.24.0          | forgelin-continuous-1.9.24.0.jar                   | None      |
+	| L     | forgelin                | 1.8.4             | forgelin-continuous-1.9.24.0.jar                   | None      |
+	| L     | gendustry               | 1.6.5.8           | gendustry-1.6.5.8-mc1.12.2.jar                     | None      |
+	| L     | waila                   | 1.8.26            | hwyla-1.8.26-b41_1.12.2.jar                        | None      |
+	| L     | industrialforegoing     | 1.12.2-1.12.2     | industrialforegoing-1.12.2-1.11.5-215.jar          | None      |
+	| L     | industrialupgrade       | 3.3.0.47          | IndustrialUpgrade-1.12.2-3.3.0.47.jar              | None      |
+	| L     | ironchest               | 1.12.2-7.0.67.844 | ironchest_1.12.2_7.0.72.847.jar                    | None      |
+	| L     | jei                     | 4.16.1.1012       | jei_1.12.2-4.16.1.1012.jar                         | None      |
+	| L     | jeibees                 | 0.9.0.5           | jeibees-0.9.0.5-mc1.12.2.jar                       | None      |
+	| L     | journeymap              | 1.12.2-5.7.1p2    | journeymap-1.12.2-5.7.1p2.jar                      | None      |
+	| L     | jee                     | 1.0.8             | justenoughenergistics-1.12.2-1.0.8.jar             | None      |
+	| L     | mantle                  | 1.12-1.3.3.55     | mantle-1.12-1.3.3.55.jar                           | None      |
+	| L     | moartinkers             | 0.6.0             | moartinkers-0.6.0.jar                              | None      |
+	| L     | morebees                | 1.12.2-2.0.1      | morebees-1.12.2-2.0.1.jar                          | None      |
+	| L     | packagedauto            | 1.12.2-1.0.2.6    | packagedauto-mod-1_12_2.jar                        | None      |
+	| L     | packagedavaritia        | 1.12.2-1.0.1.3    | packagedavaritia-mod-1_12_2.jar                    | None      |
+	| L     | placebo                 | 1.6.0             | placebo-1.12.2-1.6.1.jar                           | None      |
+	| L     | projectintelligence     | 1.0.9             | projectintelligence-1.12.2-1.0.9.28-universal.jar  | None      |
+	| L     | redstoneflux            | 2.1.1             | redstoneflux-1.12-2.1.1.1-universal.jar            | None      |
+	| L     | solarflux               | 12.4.11           | SolarFluxReborn-1.12.2-12.4.11.jar                 | None      |
+	| L     | bq_standard             | 3.4.173           | standardexpansion-3.4.173 (1).jar                  | None      |
+	| L     | storagedrawers          | 5.2.2             | StorageDrawers-1.12.2-5.4.2.jar                    | None      |
+	| L     | taiga                   | 1.12.2-1.3.3      | taiga-1.12.2-1.3.4.jar                             | None      |
+	| L     | tconstruct              | 1.12.2-2.13.0.183 | tconstruct-1.12.2-2.13.0.183.jar                   | None      |
+	| L     | teslacorelib            | 1.0.15            | tesla-core-lib-1.12.2-1.0.15.jar                   | None      |
+	| L     | teslacorelib_registries | 1.0.15            | tesla-core-lib-1.12.2-1.0.15.jar                   | None      |
+	| L     | thermalexpansion        | 5.5.7             | ThermalExpansion-1.12.2-5.5.7.1-universal.jar      | None      |
+	| L     | thermalfoundation       | 2.6.7             | thermalfoundation-1.12.2-2.6.7.1-universal.jar     | None      |
+	| L     | tinkersjei              | 1.2               | tinkersjei-1.2.jar                                 | None      |
+	| L     | immersiveengineering    | 0.12-98           | immersiveengineering-0.12-98.jar                   | None      |
+	| L     | jade                    | 0.1.0             | jade-0.1.0.jar                                     | None      |
+
+	Loaded coremods (and transformers): 
+IELoadingPlugin (ImmersiveEngineering-core-0.12-98.jar)
+  blusunrize.immersiveengineering.common.asm.IEClassTransformer
+Forgelin-Continuous (forgelin-continuous-1.9.24.0.jar)
+  
+Do not report to Forge! (If you haven't disabled the FoamFix coremod, try disabling it in the config! Note that this bit of text will still appear.) (foamfix-0.10.10.jar)
+  pl.asie.foamfix.coremod.FoamFixTransformer
+	Profiler Position: N/A (disabled)
+	Is Modded: Definitely; Server brand changed to 'Mohist'
+	Type: Dedicated Server (map_server.txt)

@@ -1,0 +1,55 @@
+{
+  "questProgress:9": {
+    "0:10": {
+      "questID:3": 0,
+      "completed:9": {
+        "0:10": {
+          "claimed:1": 1,
+          "uuid:8": "75f41576-c9ae-3be1-9e5a-f6091a7fa867",
+          "timestamp:4": 1780387236437
+        },
+        "1:10": {
+          "claimed:1": 1,
+          "uuid:8": "1491f9c7-5cae-3a21-9231-a17db32dc197",
+          "timestamp:4": 1780382850115
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "completeUsers:9": {
+            "0:8": "1491f9c7-5cae-3a21-9231-a17db32dc197",
+            "1:8": "75f41576-c9ae-3be1-9e5a-f6091a7fa867"
+          },
+          "userProgress:9": {
+            "0:10": {
+              "data:9": {
+                "0:3": 16
+              },
+              "uuid:8": "75f41576-c9ae-3be1-9e5a-f6091a7fa867"
+            },
+            "1:10": {
+              "data:9": {
+                "0:3": 16
+              },
+              "uuid:8": "1491f9c7-5cae-3a21-9231-a17db32dc197"
+            }
+          },
+          "index:3": 0,
+          "taskID:8": "bq_standard:retrieval"
+        }
+      }
+    },
+    "1:10": {
+      "questID:3": 1,
+      "completed:9": {},
+      "tasks:9": {
+        "0:10": {
+          "completeUsers:9": {},
+          "userProgress:9": {},
+          "index:3": 0,
+          "taskID:8": "bq_standard:retrieval"
+        }
+      }
+    }
+  }
+}

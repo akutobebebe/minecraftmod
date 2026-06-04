@@ -1,0 +1,33 @@
+{
+  "industrialupgrade:main/root": {
+    "criteria": {
+      "tttt": "2026-06-02 12:33:29 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/acacia_planks": {
+    "criteria": {
+      "has_log2": "2026-06-02 12:48:57 +0300"
+    },
+    "done": true
+  },
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_by_something": "2026-06-02 12:33:58 +0300"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "beaches": "2026-06-02 13:41:39 +0300",
+      "savanna": "2026-06-02 12:33:29 +0300"
+    },
+    "done": false
+  },
+  "minecraft:story/root": {
+    "criteria": {
+      "crafting_table": "2026-06-03 13:47:21 +0300"
+    },
+    "done": true
+  }
+}

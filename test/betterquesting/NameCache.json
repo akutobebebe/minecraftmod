@@ -1,0 +1,24 @@
+{
+  "nameCache:9": {
+    "0:10": {
+      "name:8": "123",
+      "isOP:1": 1,
+      "uuid:8": "75f41576-c9ae-3be1-9e5a-f6091a7fa867"
+    },
+    "1:10": {
+      "name:8": "107lego3",
+      "isOP:1": 1,
+      "uuid:8": "8a3351cd-56bd-40e3-acd7-73f856f78d70"
+    },
+    "2:10": {
+      "name:8": "multitool",
+      "isOP:1": 1,
+      "uuid:8": "45a59252-9e81-4023-857f-eb0b83ae8c51"
+    },
+    "3:10": {
+      "name:8": "multitool",
+      "isOP:1": 1,
+      "uuid:8": "1491f9c7-5cae-3a21-9231-a17db32dc197"
+    }
+  }
+}

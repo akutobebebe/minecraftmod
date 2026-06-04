@@ -1,0 +1,38 @@
+[PREINITIALIZATION][SERVER][INFO] Current loaders after merging: [[preinit]]
+[PREINITIALIZATION][SERVER][INFO] Loading scripts for loader with names [preinit]
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: panel.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: recept.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] [preinit | SIDE_SERVER]: Skipping file {[0:crafttweaker]: recipes.zs} as we are currently loading with a different loader
+[PREINITIALIZATION][SERVER][INFO] Completed script loading in: 1ms
+[INITIALIZATION][SERVER][INFO] CraftTweaker: Building registry
+[INITIALIZATION][SERVER][INFO] CraftTweaker: Successfully built item registry
+[INITIALIZATION][SERVER][INFO] Current loaders after merging: [[preinit], [recipeevent | crafttweaker]]
+[INITIALIZATION][SERVER][INFO] Loading scripts for loader with names [crafttweaker | recipeevent]
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: panel.zs}
+[INITIALIZATION][SERVER][INFO] Adding Extreme recipe avaritia:craft_tweaker_shaped_solarflux_solar_panel_8 for Solar Panel VIII
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: recept.zs}
+[INITIALIZATION][SERVER][INFO] Adding Extreme recipe avaritia:craft_tweaker_shaped_extrautils2_quarryproxy for Quantum Quarry Actuator
+[INITIALIZATION][SERVER][INFO] Adding Extreme recipe avaritia:craft_tweaker_shaped_extrautils2_quarry for Quantum Quarry
+[INITIALIZATION][SERVER][INFO] Adding Extreme recipe avaritia:craft_tweaker_shaped_draconicevolution_chaos_shard for Chaos Shard
+[INITIALIZATION][SERVER][INFO] Adding Extreme recipe avaritia:craft_tweaker_shaped_draconicevolution_draconic_spawner for Stabilized Mob Spawner
+[INITIALIZATION][SERVER][INFO] [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: recipes.zs}
+[INITIALIZATION][SERVER][INFO] Completed script loading in: 471ms
+[POSTINITIALIZATION][SERVER][INFO] Removing recipes for various outputs
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Fluxed Singularity with name ct_shaped-1427507751
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Solar Panel I with name ct_shaped-2039680973
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Solar Panel II with name ct_shaped-1342394254
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Solar Panel III with name ct_shaped-479677301
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Solar Panel IV with name ct_shaped123063819
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Solar Panel V with name ct_shaped1162421389
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Solar Panel VI with name ct_shaped1816264463
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Solar Panel VII with name ct_shaped1775214527
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Netherrack with name ct_shaped-1823514728
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Primitive Macerator with name ct_shaped1341988603
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Mechanical Stamp with name ct_shaped-29636228
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Sky Stone Block with name ct_shaped426975156
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Fluix Crystal with name ct_shaped-1622817514
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Golden Apple with name ct_shaped-322181490
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Netherrack with name ct_shaped-1823514727
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Primitive Macerator with name ct_shaped1341988604
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Mechanical Stamp with name ct_shaped-29636227
+[POSTINITIALIZATION][SERVER][INFO] Adding shaped recipe for Sky Stone Block with name ct_shaped426975157

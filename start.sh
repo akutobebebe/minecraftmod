@@ -1,0 +1,1 @@
+java -jar mohist-1.12.2-2d59d5a4-server.jar

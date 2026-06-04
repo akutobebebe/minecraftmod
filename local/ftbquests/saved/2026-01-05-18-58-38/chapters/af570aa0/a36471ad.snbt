@@ -1,0 +1,19 @@
+{
+	title: "Перші колоди",
+	x: 0.0d,
+	y: 0.0d,
+	description: "Зруби дерево, щоб почати виживання.",
+	tasks: [{
+		uid: "7bb94596",
+		type: "item",
+		items: [{
+			item: "minecraft:log"
+		}]
+	}],
+	rewards: [{
+		uid: "00000000",
+		type: "item",
+		item: "minecraft:apple",
+		count: 4
+	}]
+}

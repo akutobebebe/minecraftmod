@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "75f41576-c9ae-3be1-9e5a-f6091a7fa867",
+    "name": "123",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "1491f9c7-5cae-3a21-9231-a17db32dc197",
+    "name": "multitool",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  }
+]

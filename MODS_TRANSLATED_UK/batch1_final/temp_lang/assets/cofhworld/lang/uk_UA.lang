@@ -1,0 +1,6 @@
+#uk_UA
+cofhworld.reload.usage=Перезавантаження конфігурації CoFHWorld
+cofh_world.reload.successful=Конфігурацію перезавантажено.
+cofhworld.reload.failed=Не вдалося перезавантажити конфіг; перевірте логи.
+cofhworld.list.usage=Список усіх функцій CoFHWorld
+cofhworld.list=--- Завантажені функції CoFHWorld сторінка %d з %d ---

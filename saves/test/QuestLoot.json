@@ -1,0 +1,22 @@
+{
+  "groups:9": {
+    "0:10": {
+      "name:8": "Loot Group",
+      "weight:3": 11,
+      "ID:3": 0,
+      "rewards:9": {
+        "0:10": {
+          "weight:3": 10,
+          "ID:3": 0,
+          "items:9": {}
+        }
+      }
+    },
+    "1:10": {
+      "name:8": "Loot Group",
+      "weight:3": 1,
+      "ID:3": 1,
+      "rewards:9": {}
+    }
+  }
+}
